@@ -1,0 +1,122 @@
+[*] sending 11 commands, window=60.0s each
+[*] SIGSTOP maker_app_daemon.sh + maker_app_sample
+[*] stty -F /dev/ttyS5 1000000 raw -echo cs8 -parenb -ixon -ixoff
+[info] drained 93 bytes of ambient Marlin chatter
+
+=== @M155 S0*09A6 ===
+    ok
+    
+    +ringbuf:0,328,1
+
+=== @G28*4C91 ===
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: save_hominng_current=673 887 795 795
+    pin name is invalid
+    pin name is invalid
+    =====stepperX.stored.stealthChop_enabled set success=====
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    =====stepperY.stored.stealthChop_enabled set success=====
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: set_stepping_mode=1 1 1 1
+    echo:current bed leveling state: enabled-1, valid-1, new state-0
+    
+
+=== @M400*7DB9 ===
+    X:-1.00 Y:248.00 Z:10.00 E:0.00 Count X:-128 Y:31744 Z:3958
+    pin name is invalid
+    echo: start-sensorless=500 0 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 1 1 1 1
+     T:22.26 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:4 7 6 0 61 61 endstop:5 0 0 16889 16290 0 0
+
+=== @M114*E5FC ===
+    X:-1.00 Y:248.00 Z:10.00 E:0.00 Count X:-45312 Y:31744 Z:3999
+    ok
+    
+    +ringbuf:2,200,0
+
+=== @M2024*2116 ===
+    ok
+    
+    +ringbuf:2,200,0
+
+=== @M400*7DB9 ===
+     T:22.25 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:4 7 6 0 49 17 endstop:5 0 0 46889 46290 0 0
+    X-STOPDDD!
+    
+    echo: end-sensorless=0 0 0 0
+    echo: homing_threshold=80 80 105 105
+
+=== @M114*E5FC ===
+    pin name is invalid
+    echo: start-sensorless=500 0 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 1 1 1 1
+
+=== @M2025*3137 ===
+    X-STOPDDD!
+    
+    echo: end-sensorless=0 0 0 0
+    echo: homing_threshold=80 80 105 105
+    ======axis: 0======pos: -10.000000, threshold: -15.000000=======
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: restore_stepping_mode=0 1 1 1
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: restore_hominng_current=795 887 795 795
+    pin name is invalid
+    echo: start-sensorless=0 520 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 0 1 1 1
+
+=== @M400*7DB9 ===
+     T:22.14 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:4 8 6 0 61 42 endstop:5 0 0 11353 9754 0 0
+
+=== @M114*E5FC ===
+     T:22.35 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:4 8 6 0 61 28 endstop:5 0 0 41353 39754 0 0
+    Y-STOPDDD!
+    
+    echo: end-sensorless=0 0 0 0
+    echo: homing_threshold=80 80 105 105
+
+=== @M155 S3*39C5 ===
+    pin name is invalid
+    echo: start-sensorless=0 520 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 0 1 1 1
+[*] SIGCONT maker_app_sample + maker_app_daemon.sh

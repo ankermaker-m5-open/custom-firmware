@@ -1,0 +1,56 @@
+--- a/platformio.ini	2021-09-12 18:30:27.000000000 -0600
++++ b/platformio.ini	2026-11-25 13:03:53.135427613 -0700
+@@ -13,15 +13,15 @@
+ [platformio]
+ src_dir      = Marlin
+ boards_dir   = buildroot/share/PlatformIO/boards
+-default_envs = mega2560
++default_envs = ANKER_MAKE_F4
+ include_dir  = Marlin
+ extra_configs =
+     ini/avr.ini
+     ini/due.ini
+     ini/esp32.ini
+     ini/features.ini
+-    ini/lpc176x.ini
+-    ini/native.ini
++    ini/lpc176x.i
++    #ini/native.ini
+     ini/samd51.ini
+     ini/stm32-common.ini
+     ini/stm32f0.ini
+@@ -46,6 +46,7 @@
+   pre:buildroot/share/PlatformIO/scripts/common-cxxflags.py
+   pre:buildroot/share/PlatformIO/scripts/preflight-checks.py
+   post:buildroot/share/PlatformIO/scripts/common-dependencies-post.py
++  extra_script.py
+ lib_deps           =
+ default_src_filter = +<src/*> -<src/config> -<src/HAL> +<src/HAL/shared>
+   -<src/lcd/HD44780> -<src/lcd/TFTGLCD> -<src/lcd/dogm> -<src/lcd/tft> -<src/lcd/tft_io>
+@@ -254,15 +255,11 @@
+ build_flags   = ${common.build_flags}
+ lib_deps      = ${common.lib_deps}
+ monitor_speed = 250000
+-monitor_flags =
+-  --quiet
+-  --echo
+-  --eol
+-    LF
+-  --filter
+-    colorize
+-  --filter
+-    time
++monitor_echo = yes
++monitor_eol = LF
++monitor_filters =
++   colorize
++   time
+ 
+ #
+ # Just print the dependency tree
+@@ -271,4 +268,4 @@
+ platform    = atmelavr
+ board       = megaatmega2560
+ build_flags = -c -H -std=gnu++11 -Wall -Os -D__MARLIN_FIRMWARE__
+-src_filter  = +<src/MarlinCore.cpp>
++build_src_filter  = +<src/MarlinCore.cpp>

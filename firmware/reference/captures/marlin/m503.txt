@@ -1,0 +1,139 @@
+[*] sending 3 commands, window=10.0s each
+[*] SIGSTOP maker_app_daemon.sh + maker_app_sample
+[*] stty -F /dev/ttyS5 1000000 raw -echo cs8 -parenb -ixon -ixoff
+
+=== @M155 S0*09A6 ===
+    ok
+    
+    +ringbuf:0,328,1
+     T:23.26 /0.00 B:25.23 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+     T:23.29 /0.00 B:25.24 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+     T:23.33 /0.00 B:25.17 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+
+=== @M503*7AEA ===
+    ok
+    
+    +ringbuf:1,328,0
+    echo:  G21    ; Units in mm (mm)
+    echo:; Filament settings: Disabled
+    echo:  M200 S0 D1.75
+    echo:; Steps per unit:
+    echo:  M92 X128.00 Y128.00 Z400.00 E1371.00
+    echo:; Maximum feedrates (units/s):
+    echo:  M203 X250.00 Y250.00 Z50.00 E60.00
+    echo:; Maximum Acceleration (units/s2):
+    echo:  M201 X2500.00 Y2500.00 Z100.00 E2500.00
+    echo:; Acceleration (units/s2): P<print_accel> R<retract_accel> T<travel_accel>
+    echo:  M204 P2500.00 R2500.00 T2500.00
+    echo:; Advanced: B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> J<junc_dev>
+    echo:  M205 B20000.00 S0.00 T0.00 J0.00 R0.5000
+    echo:; Auto Bed Leveling:
+    echo:  M420 S1 Z1.00
+    echo:  G29 W I0 J0 Z-0.39750
+    echo:  G29 W I1 J0 Z-0.40000
+    echo:  G29 W I2 J0 Z-0.40250
+    echo:  G29 W I3 J0 Z-0.39750
+    echo:  G29 W I4 J0 Z-0.31750
+    echo:  G29 W I5 J0 Z-0.38000
+    echo:  G29 W I6 J0 Z-0.22000
+    echo:  G29 W I0 J1 Z-0.23750
+    echo:  G29 W I1 J1 Z-0.16250
+    echo:  G29 W I2 J1 Z-0.16500
+    echo:  G29 W I3 J1 Z-0.16000
+    echo:  G29 W I4 J1 Z-0.23750
+    echo:  G29 W I5 J1 Z-0.14250
+    echo:  G29 W I6 J1 Z-0.06000
+    echo:  G29 W I0 J2 Z0.00250
+    echo:  G29 W I1 J2 Z-0.00250
+    echo:  G29 W I2 J2 Z-0.08500
+    echo:  G29 W I3 J2 Z-0.00250
+    echo:  G29 W I4 J2 Z-0.07750
+    echo:  G29 W I5 J2 Z-0.06250
+    echo:  G29 W I6 J2 Z0.02000
+    echo:  G29 W I0 J3 Z0.00250
+    echo:  G29 W I1 J3 Z0.08000
+    echo:  G29 W I2 J3 Z0.07500
+    echo:  G29 W I3 J3 Z0.07750
+    echo:  G29 W I4 J3 Z0.00500
+    echo:  G29 W I5 J3 Z0.01750
+    echo:  G29 W I6 J3 Z0.01750
+    echo:  G29 W I0 J4 Z0.24000
+    echo:  G29 W I1 J4 Z0.24000
+    echo:  G29 W I2 J4 Z0.15500
+    echo:  G29 W I3 J4 Z0.15750
+    echo:  G29 W I4 J4 Z0.09000
+    echo:  G29 W I5 J4 Z0.09750
+    echo:  G29 W I6 J4 Z0.17750
+    echo:  G29 W I0 J5 Z0.40000
+    echo:  G29 W I1 J5 Z0.40000
+    echo:  G29 W I2 J5 Z0.31500
+    echo:  G29 W I3 J5 Z0.23750
+    echo:  G29 W I4 J5 Z0.17000
+    echo:  G29 W I5 J5 Z0.17750
+    echo:  G29 W I6 J5 Z0.25750
+    echo:  G29 W I0 J6 Z0.40000
+    echo:  G29 W I1 J6 Z0.40000
+    echo:  G29 W I2 J6 Z0.31500
+    echo:  G29 W I3 J6 Z0.31750
+    echo:  G29 W I4 J6 Z0.25250
+    echo:  G29 W I5 J6 Z0.17500
+    echo:  G29 W I6 J6 Z0.17750
+    echo:; Endstop adjustment:
+    echo:  M666 Z0.00
+    echo:; PID settings:
+    echo:  M301 P22.89 I1.85 D70.73
+    echo:  M304 P88.27 I17.51 D296.60
+    echo:; Controller Fan
+    echo:  M710 S255 I0 A1 D60 ; (100% 0%)
+    echo:; Z-Probe Offset (mm):
+    echo:  M851 X0 Y0 Z0.16
+    echo:; Stepper driver current:
+    echo:  M906 X800 Y1600 Z800
+    echo:  M906 I1 Z800
+    echo:  M906 T0 E1200
+    echo:; Hybrid Threshold:
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo:  M913 X0 Y0 Z282
+    pin name is invalid
+    echo:  M913 I1 Z282
+    pin name is invalid
+    echo:  M913 T0 E0
+    echo:; StallGuard threshold:
+    echo:  M914 X80 Y80 Z105
+    echo:; Driver stepping mode:
+    echo:  M569 S1  Z
+    echo:  M569 S1 I1  Z
+    echo:  M569 T0 E
+    echo:; Linear Advance:
+    echo:  M900 K0.05
+    echo:; anker anlign:
+    echo:  z1:0.17
+    echo:  z2:0.00
+    echo:; Babystep total:
+    echo:  M290 Z0
+    echo:  M4808 S10
+     T:23.41 /0.00 B:25.18 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+     T:23.17 /0.00 B:25.17 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+     T:23.32 /0.00 B:25.14 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+     T:23.29 /0.00 B:25.07 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+
+=== @M155 S3*39C5 ===
+    ok
+    
+    +ringbuf:0,328,1
+     T:23.25 /0.00 B:25.25 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+     T:23.31 /0.00 B:25.16 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+     T:23.32 /0.00 B:25.05 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+[*] SIGCONT maker_app_sample + maker_app_daemon.sh

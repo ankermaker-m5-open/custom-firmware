@@ -1,0 +1,120 @@
+[*] sending 19 commands, window=3.0s each
+[*] SIGSTOP maker_app_daemon.sh + maker_app_sample
+[*] stty -F /dev/ttyS5 1000000 raw -echo cs8 -parenb -ixon -ixoff
+
+=== @M155 S0*09A6 ===
+    ok
+    
+    +ringbuf:0,328,1
+
+=== @M3004*31C0 ===
+    ok
+    
+    +ringbuf:1,328,0
+    echo:M3004 2.0.3
+    
+     T:22.12 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1963 endstop:0 0 0 0 0 0 0
+
+=== @M3005*21E1 ===
+    ok
+    
+    +ringbuf:1,328,0
+    echo:M3005,0
+    
+
+=== @M3011 S0*19AC ===
+    ok
+    
+    +ringbuf:1,328,0
+    ANKER_V8111_BOOT_V1.0.3
+
+=== @M3011 S2*39EE ===
+    ok
+    
+    +ringbuf:1,328,0
+
+=== @M3011 S10*2A7A ===
+    ok
+    
+    +ringbuf:1,328,0
+     T:22.26 /0.00 B:23.63 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1963 endstop:0 0 0 0 0 0 0
+
+=== @M3011 S255*3F7B ===
+    ok
+    
+    +ringbuf:1,328,0
+
+=== @M3020*1726 ===
+    ok
+    
+    +ringbuf:1,328,0
+
+=== @M3030*2417 ===
+    ok
+    
+    +ringbuf:1,328,0
+
+=== @M3032*0455 ===
+    ok
+    
+    +ringbuf:1,328,0
+     T:22.22 /0.00 B:23.79 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1963 endstop:0 0 0 0 0 0 0
+
+=== @M3033*1474 ===
+    ok
+    
+    +ringbuf:1,328,0
+
+=== @M3034*6493 ===
+    ok
+    
+    +ringbuf:0,328,1
+
+=== @M3035*74B2 ===
+    ok
+    
+    +ringbuf:1,328,0
+    echo: M3035 [H<hotend type>] = 0, hotend[260, 22.89, 1.85, 70.73]
+
+=== @M2021*71B3 ===
+    ok
+    
+    +ringbuf:0,328,1
+     T:22.23 /0.00 B:23.50 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1963 endstop:0 0 0 0 0 0 0
+
+=== @M2024*2116 ===
+    ok
+    
+    +ringbuf:0,328,1
+    a-STOPDDD!
+    
+
+=== @M2025*3137 ===
+    ok
+    
+    +ringbuf:1,328,1
+    a-STOPDDD!
+    
+
+=== @M2031*4282 ===
+    ok
+    
+    +ringbuf:1,328,0
+
+=== @M5001*46FC ===
+     T:22.20 /0.00 B:23.59 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1921 endstop:0 0 0 0 0 0 0
+    ok
+    
+    +ringbuf:1,328,0
+    Unknown command: "M5001"
+
+=== @M155 S3*39C5 ===
+    ok
+    
+    +ringbuf:0,328,1
+[*] SIGCONT maker_app_sample + maker_app_daemon.sh

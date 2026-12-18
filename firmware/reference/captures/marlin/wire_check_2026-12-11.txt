@@ -1,0 +1,97 @@
+# Captured 2026-12-11 by reference/scripts/analysis/marlin_wire_check.py, printer idle and unhomed, Marlin V3.1.25.
+# Steps: wire_check_steps.json. Replayed against the simulator by tests/fakes/marlin_sim_replay_test.go.
+[*] SIGSTOP maker_app_daemon.sh + maker_app_sample
+[*] stty -F /dev/ttyS5 1000000 raw -echo cs8 -parenb -ixon -ixoff
+=== 01 M155 S0 (auto-report off) ===
+    ok
+    +ringbuf:0,328,1
+=== 02 M105 ===
+    ok
+    +ringbuf:1,328,0
+    ok T:21.62 /0.00 B:22.81 /0.00 @:0 B@:0
+     T:21.50 /0.00 B:22.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+=== 03 M114 ===
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    ok
+    +ringbuf:1,328,0
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+=== 04 M115 ===
+    ok
+    +ringbuf:0,328,1
+    Unknown command: "M115"
+=== 05 M3003 bare ===
+    ok
+    +ringbuf:0,328,1
+    echo:M3003 V 334
+    echo:M3003 A0 0
+    echo:M3003 A1 0
+    echo:M3003 V334
+=== 06 M2021 ===
+    ok
+    +ringbuf:0,328,1
+     T:21.56 /0.00 B:22.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+=== 07 bad CRC ===
+    Request retry
+    Crc check failed,0000 != E5FC,@M114*0000
+=== 08 short repeat 1 ===
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    ok
+    +ringbuf:1,328,0
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+=== 09 short repeat 2 ===
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    ok
+    +ringbuf:1,328,0
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+=== 10 long frame 1 ===
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    ok
+    +ringbuf:4,328,0
+    ok T:21.61 /0.00 B:22.87 /0.00 @:0 B@:0
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    ok T:21.61 /0.00 B:22.87 /0.00 @:0 B@:0
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+     T:21.83 /0.00 B:22.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+=== 11 long frame repeat ===
+    ok
+    crc collision...
+    Repeat packet
+=== 12 different long frame ===
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    ok
+    +ringbuf:4,328,0
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    ok T:21.66 /0.00 B:22.97 /0.00 @:0 B@:0
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    ok T:21.66 /0.00 B:22.97 /0.00 @:0 B@:0
+=== 13 no newline ===
+     T:21.63 /0.00 B:22.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+=== 14 partial then newline 0.5s ===
+    Multi pack recv timeout
+    Request retry
+    Multi pack recv timeout
+    Request retry
+=== 15 after partial M105 ===
+    ok
+    +ringbuf:1,328,0
+    ok T:21.68 /0.00 B:23.07 /0.00 @:0 B@:0
+=== 16 non-hex CRC ===
+    Request retry
+    Crc check failed,0000 != C6EC,@M105*ZZZZ
+     T:21.62 /0.00 B:22.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+=== 17 too long (260x M105) ===
+    Request retry
+    Multi pack too long.
+=== 18 recovery M114 ===
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+    ok
+    +ringbuf:1,328,0
+    X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+[*] SIGCONT maker_app_sample + maker_app_daemon.sh

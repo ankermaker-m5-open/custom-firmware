@@ -1,0 +1,166 @@
+# Stock V3.1.25 temperature-watch lines, from the printer's own maker_app log
+# (decrypted 2026-12-08), by marlin/tests/fixtures/extract_stock_traces.py.
+# Read by marlin/tests/temp_watch_test.cpp and tests/fakes (the simulator).
+== cooling
+=============hotend: err_count: 0, cur_temp: 131.540573, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 131.211624, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 130.866226, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 130.553726, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 130.202850, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 129.877930, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 129.589844, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 129.213867, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 128.916016, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 128.652344, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 128.305664, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 128.051758, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 127.622070, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 127.387695, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 127.050781, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 126.860352, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 126.459961, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 126.147461, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 125.864258, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 125.546875, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 125.327148, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 124.985352, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 124.667969, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 124.448242, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 124.062500, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 123.779297, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 123.432617, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 123.002930, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 122.841797, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 122.500000, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 122.207031, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 121.860352, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 121.591797, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 121.318359, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 121.030273, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 120.703125, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 120.405273, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 120.146484, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 119.801140, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 119.488640, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 119.171402, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 118.953598, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 118.570076, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 118.451706, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 118.025566, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 117.779358, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 117.471588, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 117.215912, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 116.908142, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 116.642990, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 116.358902, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 116.074814, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 115.776512, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 115.525566, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 115.156250, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 114.952652, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 114.616478, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 114.351326, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 114.024620, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 113.655304, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 113.536934, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 113.172348, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 112.911934, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 112.632576, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 112.301140, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 112.026512, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 111.766098, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 111.529358, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 111.155304, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 110.909088, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 110.724434, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 110.326706, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 110.080490, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 109.634148, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 109.359756, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 108.689026, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 108.300308, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 107.865852, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 107.378052, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 106.928352, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 106.524391, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 106.021339, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 105.518295, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 105.259148, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 104.702744, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 104.169205, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 103.818596, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 103.391769, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 102.972565, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 102.675308, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 102.225609, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 101.699692, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 101.204269, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 100.884148, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 100.335365, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 99.988838, target_temp: 0.000000, base_temp: 135.049347
+=============hotend: err_count: 0, cur_temp: 99.810265, target_temp: 0.000000, base_temp: 135.049347
+== cooling
+=============hotend: err_count: 0, cur_temp: 88.746048, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 88.556168, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 88.421677, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 88.196205, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 88.022156, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 87.867882, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 87.666138, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 87.484177, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 87.298256, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 87.159813, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 86.969940, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 86.780060, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 86.606010, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 86.420097, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 86.246048, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 86.095726, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 85.905853, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 85.735756, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 85.541931, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 85.395569, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 85.174049, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 85.055382, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 84.889244, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 84.727058, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 84.529274, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 84.359177, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 84.185127, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 84.042725, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 83.892403, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 83.710442, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 83.544304, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 83.374207, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 83.231804, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 83.061707, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 82.903481, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 82.705696, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 82.563293, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 82.432755, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 82.266617, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 82.060921, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 81.930382, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 81.772156, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 81.602058, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 81.471519, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 81.309334, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 81.143196, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 81.024529, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 80.850471, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 80.700157, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 80.557755, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 80.379745, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 80.245255, target_temp: 0.000000, base_temp: 90.591515
+=============hotend: err_count: 0, cur_temp: 80.102844, target_temp: 0.000000, base_temp: 90.591515
+== heatup
+echo: hotendtemp count 1, crr1 24, cur 0.00
+echo: hotendtemp count 16, crr1 57, cur 0.00
+echo: hotendtemp count 21, crr1 71, cur 24.00
+echo: hotendtemp count 20, crr1 115, cur 60.00
+echo: hotendtemp count 21, crr1 128, cur 74.00
+echo: hotendtemp count 20, crr1 164, cur 118.00
+echo: hotendtemp count 21, crr1 175, cur 131.00
+=========hotend: shock start: cur 199.17, tar 200
+=============enter prestable state
+===========enter stable state

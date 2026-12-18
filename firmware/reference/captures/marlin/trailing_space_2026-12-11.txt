@@ -1,0 +1,12 @@
+# 2026-12-11 trailing spaces: harmless, and one extra space defeats the repeated-frame drop.
+[*] SIGSTOP maker_app_daemon.sh + maker_app_sample
+[*] stty -F /dev/ttyS5 1000000 raw -echo cs8 -parenb -ixon -ixoff
+=== M114 + space ===
+=== M105 + 3 spaces ===
+=== M3003 + space ===
+=== M2021 + space ===
+=== multi + space ===
+=== long frame ===
+=== same + space ===
+=== same + 2 spaces ===
+[*] SIGCONT maker_app_sample + maker_app_daemon.sh

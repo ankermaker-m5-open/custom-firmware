@@ -1,0 +1,284 @@
+# AnkerMake M5 settings for Marlin 2.1.3, applied by scripts/apply_config.py
+# to 2.1.3's default Configuration.h ("base") and Configuration_adv.h ("adv").
+#
+# Sources:
+#   [GPL]  Anker's V3.0.75 configuration (Marlin/Configuration/V8111-5X/ANKER/DVT)
+#   [BIN]  the stock V3.1.25 binary, read as described in re/notes.md
+#   [M503] the printer's own settings dump (reference/captures/marlin/m503.txt)
+#   [2.1]  same setting, renamed or reshaped in Marlin 2.1
+# Where [GPL] and [BIN] disagree, [BIN] wins: the printer runs V3.1.25.
+
+# ---------------------------------------------------------------- base: machine
+base STRING_CONFIG_H_AUTHOR = "(ANKER, V8111 5X)"           # [GPL]
+base MOTHERBOARD = BOARD_ANKER_V8111_V0_4                    # [GPL] (pins/stm32f4/pins_ANKER_V8111_V0_4.h)
+
+# Serial: index 0 = USART1 debug, 1 = USART3 link to Linux, 2 = UART4 nozzle board
+base SERIAL_PORT = 1                                         # [GPL]
+base BAUDRATE = 1000000                                      # [GPL]
+base BAUD_RATE_GCODE on                                      # [GPL]
+base SERIAL_PORT_2 = 3                                       # [GPL] the Linux link
+base BAUDRATE_2 = 1000000                                    # [GPL]
+base SERIAL_PORT_3 off                                    # [GPL] = 4 (UART4, the nozzle board); the port drives UART4 itself (nozzle_board.cpp) so it is never read as G-code
+base BAUDRATE_3 off                                       # [GPL] 115200, see SERIAL_PORT_3
+
+# Drivers
+base X_DRIVER_TYPE = TMC2209                                 # [GPL]
+base Y_DRIVER_TYPE = TMC2209                                 # [GPL]
+base Z_DRIVER_TYPE = TMC2209                                 # [GPL]
+base Z2_DRIVER_TYPE = TMC2209                                # [GPL] dual Z screws (NUM_Z_STEPPER_DRIVERS 2 in 2.0)
+base E0_DRIVER_TYPE = TMC2209                                # [GPL]
+
+# ---------------------------------------------------------------- base: thermal
+base TEMP_SENSOR_0 = 5                                       # [GPL] Anker's own table 5 (patched thermistor_5.h)
+base TEMP_SENSOR_BED = 1                                     # [GPL] Anker's own table 1 (patched thermistor_1.h)
+base HEATER_0_MAXTEMP = 275                                  # [GPL]
+base BED_MAXTEMP = 110                                       # [GPL] tighter than upstream's 150
+base DEFAULT_KP = 22.89                                      # [GPL][BIN][M503] M301 P22.89
+base DEFAULT_KI = 1.85                                       # [GPL][M503]
+base DEFAULT_KD = 70.73                                      # [GPL][M503]
+base PID_FUNCTIONAL_RANGE = 10                               # [GPL]
+base PIDTEMPBED on                                           # [GPL]
+base DEFAULT_BED_KP = 88.27                                  # [GPL][M503] M304 P88.27
+base DEFAULT_BED_KI = 17.51                                  # [GPL][M503]
+base DEFAULT_BED_KD = 296.60                                 # [GPL][M503]
+base EXTRUDE_MINTEMP = 165                                   # [GPL]
+base EXTRUDE_MAXLENGTH = 4000                                # [GPL]
+adv  THERMAL_PROTECTION_PERIOD = 20                          # [GPL] tighter than upstream's 40
+adv  WATCH_TEMP_PERIOD = 20                                  # [GPL]
+adv  WATCH_TEMP_INCREASE = 5                                 # [GPL]
+adv  THERMAL_PROTECTION_BED_PERIOD = 60                      # [GPL] = stock (upstream 20)
+adv  WATCH_BED_TEMP_PERIOD = 150                             # [GPL] = stock (upstream 60)
+
+# ---------------------------------------------------------------- base: endstops
+base ENDSTOPPULLUPS off                                      # [GPL]
+base ENDSTOPPULLDOWN_XMIN on                                 # [GPL]
+base ENDSTOPPULLDOWN_YMAX on                                 # [GPL]
+base ENDSTOPPULLUP_ZMIN_PROBE on                             # [GPL]
+base ENDSTOP_INTERRUPTS_FEATURE on                           # [GPL]
+
+# ---------------------------------------------------------------- base: motion
+base DEFAULT_AXIS_STEPS_PER_UNIT = { 128, 128, 400, 1312 }   # [GPL][BIN] (printer's E is calibrated: M503 E1371)
+base DEFAULT_MAX_FEEDRATE = { 250, 250, 50, 60 }             # [BIN] E 60 (GPL had 300); M503 agrees
+base LIMITED_MAX_FR_EDITING on                               # [GPL]
+base MAX_FEEDRATE_EDIT_VALUES = { 250, 250, 50, 300 }        # [GPL] not yet checked against [BIN]
+base DEFAULT_MAX_ACCELERATION = { 2500, 2500, 100, 2500 }    # [GPL][BIN][M503]
+base LIMITED_MAX_ACCEL_EDITING on                            # [GPL]
+base MAX_ACCEL_EDIT_VALUES = { 2500, 2500, 100, 2500 }       # [GPL] not yet checked against [BIN]
+base DEFAULT_ACCELERATION = 2500                             # [GPL][BIN][M503]
+base DEFAULT_RETRACT_ACCELERATION = 2500                     # [GPL][BIN][M503]
+base DEFAULT_TRAVEL_ACCELERATION = 2500                      # [GPL][BIN][M503]
+base CLASSIC_JERK off                                        # [BIN] V3.1.25 reports and uses junction deviation (GPL had classic jerk)
+base JUNCTION_DEVIATION_MM = 0.01                            # [BIN] default 0x3C23D70A
+base S_CURVE_ACCELERATION on                                 # [GPL]
+
+# ---------------------------------------------------------------- base: probe (strain gauge in the nozzle)
+base NOZZLE_AS_PROBE on                                      # [GPL]
+base Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN off                  # [GPL] own pin PB0
+base USE_PROBE_FOR_Z_HOMING on                               # [GPL]
+base NOZZLE_TO_PROBE_OFFSET = { 0, 0, 0.16 }                 # [GPL][M503] M851 Z0.16
+base XY_PROBE_FEEDRATE = 15000                               # [GPL]
+base Z_PROBE_FEEDRATE_FAST = 60                              # [GPL]
+base Z_PROBE_FEEDRATE_SLOW = Z_PROBE_FEEDRATE_FAST           # [GPL]
+base MULTIPLE_PROBING = 2                                    # [GPL]
+base DELAY_BEFORE_PROBING = 400                              # [GPL]
+base PROBING_FANS_OFF on                                     # [GPL]
+base Z_CLEARANCE_DEPLOY_PROBE = 2                            # [GPL]
+base Z_CLEARANCE_BETWEEN_PROBES = 2                          # [GPL]
+base Z_CLEARANCE_MULTI_PROBE = 2                             # [GPL]
+base Z_AFTER_PROBING = 4                                     # [GPL]
+base Z_PROBE_LOW_POINT = -10                                 # [GPL]
+base PROBE_OFFSET_ZMIN = -5                                  # [GPL][2.1] Z_PROBE_OFFSET_RANGE_MIN
+base PROBE_OFFSET_ZMAX = 5                                   # [GPL][2.1] Z_PROBE_OFFSET_RANGE_MAX
+base Z_MIN_PROBE_REPEATABILITY_TEST on                       # [GPL] M48
+base PREHEAT_BEFORE_LEVELING on                              # [GPL]
+base LEVELING_NOZZLE_TEMP = 180                              # [GPL]
+base LEVELING_BED_TEMP = 60                                  # [GPL]
+
+# ---------------------------------------------------------------- base: geometry and homing
+base Y_HOME_DIR = 1                                          # [GPL]
+base X_BED_SIZE = 235                                        # [GPL]
+base Y_BED_SIZE = 235                                        # [GPL]
+base X_MIN_POS = -1                                          # [GPL]
+base Y_MIN_POS = -5                                          # [GPL]
+base Y_MAX_POS = (Y_BED_SIZE + 13)                           # [GPL] 248, the unhomed Y after boot
+base Z_MAX_POS = 250                                         # [GPL]
+base NO_MOTION_BEFORE_HOMING on                              # [GPL]
+base HOME_AFTER_DEACTIVATE on                                # [GPL]
+base Z_SAFE_HOMING on                                        # [GPL] at X_CENTER, Y_CENTER
+base HOMING_FEEDRATE_MM_M = { (35*60), (35*60), (10*60) }    # [BIN] 0x08066960: 2100, 2100, 600 mm/min (GPL had 45/40)
+base Z_CLEARANCE_FOR_HOMING = 10                             # [GPL][2.1] Z_HOMING_HEIGHT
+base Z_AFTER_HOMING = 2                                      # [BIN] G28 step 13: Z to at least 2 mm (GPL had 1)
+
+# ---------------------------------------------------------------- base: bed leveling
+base AUTO_BED_LEVELING_BILINEAR on                           # [GPL]
+base RESTORE_LEVELING_AFTER_G28 on                           # [GPL]
+base DEBUG_LEVELING_FEATURE on                               # [GPL] only prints after M111 S32
+base DEFAULT_LEVELING_FADE_HEIGHT = 1                        # [GPL][M503] M420 Z1.00
+base all GRID_MAX_POINTS_X = 7                                   # [GPL][M503] 7x7 mesh
+base EXTRAPOLATE_BEYOND_GRID on                              # [GPL]
+base PROBE_Y_FIRST on                                        # [GPL]
+
+# ---------------------------------------------------------------- base: storage
+base EEPROM_SETTINGS on                                      # [GPL] (flash emulation, set by the pins file)
+base EEPROM_AUTO_INIT on                                     # [GPL]
+
+# ---------------------------------------------------------------- adv: idle and fans
+adv  DISABLE_IDLE_X off                                      # [GPL][2.1] DISABLE_INACTIVE_X false
+adv  DISABLE_IDLE_Y off                                      # [GPL][2.1] DISABLE_INACTIVE_Y false
+adv  DISABLE_IDLE_Z off                                      # [GPL][2.1] DISABLE_INACTIVE_Z false
+adv  USE_CONTROLLER_FAN on                                   # [GPL][M503] M710
+adv  CONTROLLER_FAN_PIN = PB14                               # [GPL]
+adv  CONTROLLER_FAN_EDITABLE on                              # [GPL]
+adv  E0_AUTO_FAN_PIN = PE13                                  # [GPL] hotend fan
+
+# ---------------------------------------------------------------- adv: homing
+adv  HOMING_BUMP_MM = { 10, 10, 6 }                          # [BIN] 0x08044cd0 back-off (GPL had 6, 6, 0)
+adv  HOMING_BUMP_DIVISOR = { 1, 1, 1 }                       # [BIN] second pass at the homing feed
+adv  HOMING_BACKOFF_POST_MM = { 6, 6, 4 }                    # [GPL]
+adv  IMPROVE_HOMING_RELIABILITY on                           # [GPL]
+adv  Z_MULTI_ENDSTOPS on                                     # [GPL] each Z screw stops on its own StallGuard
+
+# ---------------------------------------------------------------- adv: motion
+adv  ADAPTIVE_STEP_SMOOTHING on                              # [GPL]
+adv  LIN_ADVANCE on                                          # [GPL]
+adv  all ADVANCE_K = 0.06                                        # [GPL][2.1] LIN_ADVANCE_K; printer calibrated K0.05 (M503); default not yet checked against [BIN]
+adv  MIN_ARC_SEGMENT_MM = 0.3                                # [GPL]
+adv  N_ARC_CORRECTION off                                    # [GPL]
+adv  NO_WORKSPACE_OFFSETS on                                 # [GPL]
+
+# ---------------------------------------------------------------- adv: babystepping
+adv  BABYSTEPPING on                                         # [GPL][M503] M290
+adv  BABYSTEP_WITHOUT_HOMING on                              # [GPL]
+adv  BABYSTEP_ALWAYS_AVAILABLE on                            # [GPL]
+adv  BABYSTEP_DISPLAY_TOTAL on                               # [GPL]
+adv  BABYSTEP_ZPROBE_OFFSET on                               # [GPL]
+
+# ---------------------------------------------------------------- adv: buffers (V3.1.25 sizes)
+adv  all BLOCK_BUFFER_SIZE = 128                                 # [BIN] planner index masked with 127 (GPL had 32)
+adv  BUFSIZE = 200                                           # [BIN] queue refuses at 200 (GPL had 512)
+adv  MAX_CMD_SIZE = 96                                       # [BIN] 98-byte queue entries (GPL had 64)
+adv  RX_BUFFER_SIZE = 2048                                   # [GPL]
+adv  EMERGENCY_PARSER off                                    # [GPL] on, but Anker cut its serial hook (HAL/STM32/MarlinSerial.cpp), so it never ran; on, it would act on M112 inside unchecked frames
+
+# ---------------------------------------------------------------- adv: host output
+adv  HOST_ACTION_COMMANDS off                                # [BIN] no "//action:" strings in V3.1.25
+base HOST_KEEPALIVE_FEATURE off                              # live: no "busy: processing" during G28; see re/notes.md (open)
+
+# ---------------------------------------------------------------- adv: TMC2209
+adv  CHOPPER_TIMING = CHOPPER_DEFAULT_24V                    # [GPL]
+adv  X_CURRENT = 800                                         # [GPL][M503] M906 X800
+adv  X_MICROSTEPS = 32                                       # [GPL]
+adv  X_RSENSE = 0.11                                         # [GPL]
+adv  Y_CURRENT = 1600                                        # [GPL][M503] M906 Y1600
+adv  Y_MICROSTEPS = 32                                       # [GPL]
+adv  Y_RSENSE = 0.11                                         # [GPL]
+adv  Z_CURRENT = 800                                         # [GPL][M503]
+adv  Z_RSENSE = 0.11                                         # [GPL]
+adv  Z2_CURRENT = 800                                        # [GPL][M503] M906 I1 Z800
+adv  Z2_RSENSE = 0.11                                        # [GPL]
+adv  E0_CURRENT = 1200                                       # [GPL][M503] M906 T0 E1200
+adv  E0_RSENSE = 0.11                                        # [GPL]
+adv  STEALTHCHOP_XY off                                      # [GPL] X/Y in spreadCycle (M569 shows only Z and E)
+adv  HYBRID_THRESHOLD on                                     # [GPL]
+adv  X_HYBRID_THRESHOLD = 0                                  # [GPL]
+adv  Y_HYBRID_THRESHOLD = 0                                  # [GPL]
+adv  Z_HYBRID_THRESHOLD = 250                                # [GPL][M503] M913 Z282 is 250 after rounding
+adv  Z2_HYBRID_THRESHOLD = 250                               # [GPL]
+adv  E0_HYBRID_THRESHOLD = 1                                 # [GPL]
+adv  SENSORLESS_HOMING on                                    # [GPL]
+adv  X_STALL_SENSITIVITY = 80                                # [GPL][M503] M914 X80
+adv  Y_STALL_SENSITIVITY = 80                                # [GPL][M503] M914 Y80
+adv  TMC_DEBUG on                                            # [GPL]
+
+# ---------------------------------------------------------------- adv: StallGuard and homing values
+adv  SENSORLESS_STALLGUARD_DELAY = 200                       # [GPL]
+
+# ---------------------------------------------------------------- adv: Anker feature switches
+# [GPL] src/inc/ANKER_Config.h, MACCHINE MOTOR_5X_DVT. 1 = the feature is
+# built, 0 = it is not (kept so ported code reads the same switch).
+adv  new ANKER_MAKE_API = 1                  # Anker G-code extensions
+adv  new ANKER_GCODE_CHECK = 0
+adv  new PROVE_CONTROL = 1                   # strain-gauge probe arming line
+adv  new WS1_HOMING_5X = 1
+adv  new EVT_HOMING_5X = 1                   # home Z at the centre directly
+adv  new REPORT_LEVEL_PORT = 1
+adv  new USE_KELI_MOTOR = 0
+adv  new PROBE_COLSE_FAN1 = 0
+adv  new MOTOR_EN_CONTROL = 1                # motor driver power switch
+adv  new HEATER_EN_CONTROL = 1               # hotend 24 V supply switch (cut on faults)
+adv  new HANDSHAKE = 0
+adv  new ACCELERATION_CONTROL = 1
+adv  new HOMING_BACKOFF = 0
+adv  new ANKER_QUEUE = 1
+adv  new ANKER_LOG_DEBUG = 0
+adv  new READ_BUFFER_SIZE = 1
+adv  new BOARD_CONFIGURE = 1                 # board revision and MCU vendor straps
+adv  new PROBE_TEST = 0
+adv  new COMPATIBLE_0_2AND_0_3 = 1           # main boards V0.2/V0.3 (second bed pin)
+adv  new PHOTO_Z_LAYER = 1                   # per-layer photo trigger
+adv  new ANKER_PAUSE_FUNC = 1                # M2022-M2025
+adv  new ANKER_MULTIORDER_PACK = 1           # @...*CRC framing, +ringbuf
+adv  new ANKER_LEVEING = 1
+adv  new ANKER_LEVEING_FADE = 1
+adv  new ANKER_ANLIGN = 1                    # dual Z alignment: G36 and the stored Z1/Z2 corrections (feature/anker/align_core + anker_align); the auto-align waits for the probe-at-point
+adv  new ANKER_TMC_SET = 1
+adv  new ANKER_NOZZLE_BOARD = 1              # nozzle board link on UART4
+adv  new ANKER_M_CMDBUF = 1                  # priority command buffer
+adv  new NO_CHECK_Z_HOMING = 1
+adv  new ANKER_FIX_ENDSTOPR = 1
+adv  new USE_Z_SENSORLESS = 1                # Z screws stop on StallGuard
+adv  new USE_Z_SENSORLESS_AS_PROBE = 0
+adv  new TMC_AUTO_CONFIG = 0
+adv  new ANKER_NOZZLE_PROBE_OFFSET = 1
+adv  new ANKER_PRINT_SLOWDOWN = 0
+adv  new ANKER_LIN_PARAMETER = 1
+adv  new ANKER_TEMP_WATCH = 1                # stock temperature checks (feature/anker/temp_watch*); OVERSAMPLENR 8
+adv  new ANKER_HOMING = 0                     # stock G28 (feature/anker/homing_core + anker_homing); off until the at-printer checks. Turning it on needs USE_PROBE_FOR_Z_HOMING off (Z1 DIAG = Z_MIN) and ANKER_ANLIGN on
+adv  new ANKER_PROBE_ARM_LOW_MS = 10           # PC10 low pulse before each probe descent (old nozzle board). Stock V3.1.25: one main-loop pass, length unknown; GPL 500. Settle at the printer (tests/hardware/homing-measurements.md #9)
+adv  new ANKER_VALIDATE_HOMING_ENDSTOPS = 1
+adv  new ANKER_TEMP_ADC_FILTER = 0           # not ported: it holds the last reading while samples spread
+                                             # over 100 counts, forever on a failing sensor (replacement-firmware.md)
+adv  new ANKER_E_SMOOTH = 1
+adv  new ADAPT_DETACHED_NOZZLE = 1
+adv  new ANKER_PROBE_SET = 1
+adv  new ANKER_PROBE_DETECT_TIMES = 1
+adv  new ANKER_OVERPRESSURE_REPORT = 0
+adv  new ANKER_PROBE_CONFIRM_RETRY = 1
+
+# ---------------------------------------------------------------- adv: Anker values
+adv  new ANKER_Z_STALL_SENSITIVITY = 105                     # [BIN][M503] M914 Z105 (GPL had 100)
+adv  new ANKER_Z2_STALL_SENSITIVITY = 105                    # [BIN][M503] as Z
+adv  new ANKER_ANTHOR_STALL_SENSITIVITY = 100                # [GPL]
+adv  new ANKER_Z_AGAIN_HOMING_NUM = 3                        # [GPL]
+adv  new ANKER_PROBE_TIMEOUT = 8000                          # [GPL]
+adv  new ANTHER_TIME_Z_MIN_LIMIT = 400                       # [GPL]
+adv  new ANTHER_TIME_ANTHOR_Z_MAX_LIMIT = 1000               # [GPL]
+adv  new ANTHER_Z_DROP_DISTANCE = -14                        # [GPL]
+adv  new ANTHER_Z_RISE_DISTANCE = 2                          # [GPL]
+adv  new ANTHER_Z_STEP_DISTANCE = -2                         # [GPL]
+adv  new X_STALL_CURRENT = 700                               # [BIN] save_current 0x080561c0 (GPL had 450)
+adv  new Y_STALL_CURRENT = 900                               # [GPL]
+adv  new Z_STALL_CURRENT = 800                               # [BIN] stock keeps Z at Z_CURRENT to home (transcripts: 795; GPL had 1200)
+adv  new Z2_STALL_CURRENT = 800                              # [BIN] as Z
+adv  new X_HYBRID_HOMING_THRESHOLD = 251                     # [GPL]
+adv  new Y_HYBRID_HOMING_THRESHOLD = 251                     # [GPL]
+adv  new TCOOLTHRS_X = 500                                   # [GPL]
+adv  new TCOOLTHRS_Y = 520                                   # [GPL]
+adv  new TCOOLTHRS_Z1 = 1000                                 # [GPL]
+adv  new TCOOLTHRS_Z2 = 1000                                 # [GPL]
+adv  new HOMING_FIRST_END_Z_BACKOFF_POST_MM = { 6, 6, 0 }    # [GPL]
+adv  new DIR_THRESHOLD_SPEED = 0.2f                          # [GPL]
+adv  new MAX_EXTRA_K_ACC = 420                               # [GPL]
+adv  new MAX_EXTRA_K_SPEED = 25.0f                           # [GPL]
+adv  new LA_V1_DEFAULT_MAX_FEEDRATE = { 600, 600, 50, 80 }   # [GPL]
+adv  new LA_V1_DEFAULT_MAX_ACCELERATION = { 6000, 6000, 100, 4000 } # [GPL]
+adv  new LA_V1_DEFAULT_ACCELERATION = 6000                   # [GPL]
+adv  new LA_V1_DEFAULT_RETRACT_ACCELERATION = 4000           # [GPL]
+adv  new LA_V1_DEFAULT_TRAVEL_ACCELERATION = 6000            # [GPL]
+adv  new LA_V1_DEFAULT_EJERK = 18.0                          # [GPL]
+adv  new LA_V1_MAX_FEEDRATE_EDIT_VALUES = { 600, 600, 100, 100 } # [GPL]
+adv  new LA_V1_MAX_ACCEL_EDIT_VALUES = { 8000, 8000, 500, 8000 } # [GPL]
+adv  new LA_V1_MAX_JERK_EDIT_VALUES = { 100, 100, 100, 100 } # [GPL]
+
+# ---------------------------------------------------------------- adv: port-specific
+adv  new ANKER_LINK_SERIAL_INDEX = 1         # serial index of the Linux link (SERIAL_PORT_2); stock hard-codes 1

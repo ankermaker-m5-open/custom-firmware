@@ -1,0 +1,690 @@
+[*] sending 8 commands, window=90.0s each
+[*] SIGSTOP maker_app_daemon.sh + maker_app_sample
+[*] stty -F /dev/ttyS5 1000000 raw -echo cs8 -parenb -ixon -ixoff
+
+=== @M155 S0*09A6 ===
+    ok
+    
+    +ringbuf:0,328,1
+     T:22.14 /0.00 B:23.65 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.04 /0.00 B:23.69 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.25 /0.00 B:23.77 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.40 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.37 /0.00 B:23.98 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.28 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.23 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.23 /0.00 B:23.75 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.35 /0.00 B:23.73 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.25 /0.00 B:23.77 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.12 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.20 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.29 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.45 /0.00 B:23.69 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.23 /0.00 B:23.73 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.26 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.36 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.16 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.29 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.14 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.04 /0.00 B:23.73 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.29 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.22 /0.00 B:24.04 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.47 /0.00 B:23.67 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.05 /0.00 B:23.69 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.13 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.33 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.25 /0.00 B:23.61 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.45 /0.00 B:23.73 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+     T:22.19 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 277 endstop:0 0 0 10828 26755 0 0
+
+=== @G28*4C91 ===
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: save_hominng_current=673 887 795 795
+    pin name is invalid
+    pin name is invalid
+    =====stepperX.stored.stealthChop_enabled set success=====
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    =====stepperY.stored.stealthChop_enabled set success=====
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: set_stepping_mode=1 1 1 1
+    echo:current bed leveling state: enabled-1, valid-1, new state-0
+    
+     T:22.09 /0.00 B:23.71 /0.00 @:0 B@:0
+    echo: DEBUG:4 5 4 0 61 25 endstop:5 0 0 16077 31905 0 0
+    X:117.00 Y:117.00 Z:10.00 E:0.00 Count X:14976 Y:14976 Z:3955
+    pin name is invalid
+    echo: start-sensorless=500 0 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 1 1 1 1
+     T:22.15 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:4 7 6 0 49 11 endstop:5 0 0 46077 61405 0 0
+    X-STOPDDD!
+    
+    echo: end-sensorless=0 0 0 0
+    echo: homing_threshold=80 80 105 105
+    pin name is invalid
+    echo: start-sensorless=500 0 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 1 1 1 1
+    X-STOPDDD!
+    
+    echo: end-sensorless=0 0 0 0
+    echo: homing_threshold=80 80 105 105
+    ======axis: 0======pos: -9.992188, threshold: -15.000000=======
+     T:22.12 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:4 7 6 0 61 30 endstop:5 0 0 10541 25369 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: restore_stepping_mode=0 1 1 1
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: restore_hominng_current=795 887 795 795
+    pin name is invalid
+    echo: start-sensorless=0 520 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 0 1 1 1
+     T:22.26 /0.00 B:23.75 /0.00 @:0 B@:0
+    echo: DEBUG:4 8 6 0 49 5 endstop:5 0 0 40541 54869 0 0
+    Y-STOPDDD!
+    
+    echo: end-sensorless=0 0 0 0
+    echo: homing_threshold=80 80 105 105
+    pin name is invalid
+    echo: start-sensorless=0 520 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 0 1 1 1
+    Y-STOPDDD!
+    
+    echo: end-sensorless=0 0 0 0
+    echo: homing_threshold=80 80 105 105
+    ======axis: 1======pos: 10.000000, threshold: 15.000000=======
+     T:22.30 /0.00 B:23.79 /0.00 @:0 B@:0
+    echo: DEBUG:4 8 6 0 1999 947 endstop:5 0 0 5005 18833 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: restore_stepping_mode=0 0 1 1
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: restore_hominng_current=795 1546 795 795
+    pin name is invalid
+    pin name is invalid
+    echo: start-sensorless=0 0 2000 2000
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 0 0 1 1
+    echo: endstop-hitZ2=8 2
+    Z-STOPDDD!
+    
+     trigger!!
+    
+    echo: endstop-hitZ1=12 0
+    echo: end-sensorless=0 0 0 0
+    echo: homing_threshold=80 80 105 105
+     T:22.16 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:4 9 6 0 40 17 endstop:1 0 0 35005 36163 0 0
+    pin name is invalid
+    pin name is invalid
+    echo: start-sensorless=0 0 2000 2000
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 0 0 1 1
+    echo: endstop-hitZ1=4 1
+    Z-STOPDDD!
+    
+     trigger!!
+    
+    echo: endstop-hitZ2=12 0
+    echo: end-sensorless=0 0 0 0
+    echo: homing_threshold=80 80 105 105
+    echo: at_home= -6.0025 -0.1600 0.1600 0.0000
+    echo: z1_align=0.17 0.17
+    echo: z2_align=0.00 0.00
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: restore_stepping_mode=0 0 1 1
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: restore_hominng_current=795 1546 795 795
+    X:1.00 Y:248.00 Z:6.01 E:0.00 Count X:128 Y:31744 Z:2405
+     T:22.40 /0.00 B:23.98 /0.00 @:0 B@:0
+    echo: DEBUG:4 13 9 0 1999 1266 endstop:1 0 0 65005 42084 0 0
+    probe_start
+    
+     T:22.12 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:4 13 9 0 1999 562 endstop:7 0 0 29469 1908 0 0
+    Z-STOPDDD!
+    
+     probe trigger!!
+    
+    echo: Z homing first=-3.92
+    probe_start
+    
+     T:21.99 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:4 13 9 0 1999 1408 endstop:7 0 0 59469 21838 0 0
+    Z-STOPDDD!
+    
+     probe trigger!!
+    
+    echo_<2-0> = Z homing try:0 Probe Z at:-3.93 diff:0.01 -3.93 2157
+    echo: at_home= -3.9350 -0.1600 0.1600 0.0000
+    echo:current bed leveling state: enabled-0, valid-1, new state-1
+    
+    X:117.00 Y:117.00 Z:2.00 E:0.00 Count X:14976 Y:14976 Z:755
+    +ringbuf:2,328,1
+    ok
+     T:21.99 /0.00 B:23.61 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.00 /0.00 B:23.57 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.40 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.07 /0.00 B:23.75 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.18 /0.00 B:23.73 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.55 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.25 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.06 /0.00 B:23.73 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.06 /0.00 B:23.71 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.08 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.13 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.03 /0.00 B:23.65 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.21 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.05 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.13 /0.00 B:23.61 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.31 /0.00 B:23.77 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:21.90 /0.00 B:23.75 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:21.99 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.77 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.04 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+
+=== @M114*E5FC ===
+    X:117.00 Y:117.00 Z:2.00 E:0.00 Count X:14976 Y:14976 Z:800
+    ok
+    
+    +ringbuf:1,328,0
+    X:117.00 Y:117.00 Z:2.00 E:0.00 Count X:14976 Y:14976 Z:800
+     T:22.18 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.25 /0.00 B:23.65 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.07 /0.00 B:23.77 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.18 /0.00 B:23.77 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:21.92 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.42 /0.00 B:24.02 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.14 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.30 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.41 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.19 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.13 /0.00 B:23.67 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.43 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.27 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.23 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.43 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.06 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.34 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.36 /0.00 B:23.73 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.05 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.35 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:21.85 /0.00 B:23.73 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.12 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.08 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.59 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.11 /0.00 B:23.71 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.23 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+     T:22.15 /0.00 B:23.98 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1911 endstop:0 0 0 15158 39048 0 0
+
+=== @M2024*2116 ===
+    ok
+    
+    +ringbuf:0,328,1
+    a-STOPDDD!
+    
+     T:22.34 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.03 /0.00 B:23.79 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.11 /0.00 B:23.73 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.33 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.16 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.22 /0.00 B:23.71 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.31 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.25 /0.00 B:23.98 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.01 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.28 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:21.94 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.15 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.16 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.07 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.47 /0.00 B:23.98 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.14 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.18 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.30 /0.00 B:23.77 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.34 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.18 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.29 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.29 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.38 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.28 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.23 /0.00 B:23.75 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.30 /0.00 B:24.10 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.41 /0.00 B:23.79 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.06 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.28 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+
+=== @M114*E5FC ===
+    X:117.00 Y:117.00 Z:2.00 E:0.00 Count X:14976 Y:14976 Z:799
+    ok
+    
+    +ringbuf:1,328,0
+    X:117.00 Y:117.00 Z:2.00 E:0.00 Count X:14976 Y:14976 Z:799
+     T:22.52 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.01 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.09 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.15 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.20 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.23 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.21 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.35 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.45 /0.00 B:24.02 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:21.91 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.31 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.44 /0.00 B:23.98 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.03 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.75 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.36 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.21 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.36 /0.00 B:24.02 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.09 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.25 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.33 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.35 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:21.92 /0.00 B:23.61 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.30 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.34 /0.00 B:23.69 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:21.85 /0.00 B:23.77 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.29 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.38 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.42 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+     T:22.41 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1890 endstop:0 0 0 15158 39048 0 0
+
+=== @M2025*3137 ===
+    ok
+    
+    +ringbuf:0,328,1
+    a-STOPDDD!
+    
+     T:22.23 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:17 1 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.14 /0.00 B:23.98 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.29 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.03 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.23 /0.00 B:24.02 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.16 /0.00 B:23.75 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.05 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.21 /0.00 B:24.08 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.16 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.43 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.14 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.12 /0.00 B:24.12 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.34 /0.00 B:23.71 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.38 /0.00 B:24.10 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.49 /0.00 B:24.08 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.30 /0.00 B:24.14 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.43 /0.00 B:23.87 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.07 /0.00 B:24.02 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.33 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.14 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.33 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.25 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.22 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.34 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.36 /0.00 B:24.04 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.01 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.27 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.16 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.56 /0.00 B:24.14 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.33 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+
+=== @M114*E5FC ===
+    X:117.00 Y:117.00 Z:2.00 E:0.00 Count X:14976 Y:14976 Z:799
+    ok
+    
+    +ringbuf:1,328,0
+    X:117.00 Y:117.00 Z:2.00 E:0.00 Count X:14976 Y:14976 Z:799
+     T:22.45 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.13 /0.00 B:24.18 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1870 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.85 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.28 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.22 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.30 /0.00 B:24.04 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.58 /0.00 B:24.04 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.15 /0.00 B:24.04 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.15 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.19 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.20 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.21 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.36 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.15 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.34 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:21.98 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.14 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.19 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.08 /0.00 B:23.77 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.12 /0.00 B:24.12 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.14 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.22 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.33 /0.00 B:24.12 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.36 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.73 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.16 /0.00 B:24.02 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.08 /0.00 B:24.04 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.31 /0.00 B:23.79 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.16 /0.00 B:24.10 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.20 /0.00 B:24.10 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+
+=== @M155 S3*39C5 ===
+    ok
+    
+    +ringbuf:0,328,1
+     T:22.06 /0.00 B:24.02 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.28 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.30 /0.00 B:24.12 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.05 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.41 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.33 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:21.99 /0.00 B:24.04 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.22 /0.00 B:24.12 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.07 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.08 /0.00 B:24.02 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.19 /0.00 B:24.00 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:24.14 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1870 endstop:0 0 0 15158 39048 0 0
+     T:22.05 /0.00 B:24.02 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.38 /0.00 B:23.81 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.07 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.28 /0.00 B:24.04 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.40 /0.00 B:24.08 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.21 /0.00 B:23.96 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.22 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.12 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.33 /0.00 B:23.89 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.30 /0.00 B:23.91 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.42 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.26 /0.00 B:23.95 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.16 /0.00 B:24.02 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.36 /0.00 B:24.08 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.21 /0.00 B:24.06 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.47 /0.00 B:23.98 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+     T:22.13 /0.00 B:23.93 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1869 endstop:0 0 0 15158 39048 0 0
+[*] SIGCONT maker_app_sample + maker_app_daemon.sh

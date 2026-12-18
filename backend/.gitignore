@@ -1,0 +1,14 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+certs/*
+!certs/.gitkeep
+
+firmware_store/*
+!firmware_store/.gitkeep
+
+device_keys/

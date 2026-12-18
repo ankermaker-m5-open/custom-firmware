@@ -1,0 +1,150 @@
+[*] sending 27 commands, window=1.5s each
+[*] SIGSTOP maker_app_daemon.sh + maker_app_sample
+[*] stty -F /dev/ttyS5 1000000 raw -echo cs8 -parenb -ixon -ixoff
+
+=== @M3001*6165 ===
+    (no response within window)
+
+=== @M3002*5106 ===
+    (no response within window)
+
+=== @M3003*4127 ===
+     334
+    
+    echo:M3003 A0 0
+    
+    echo:M300 T:22.04 /0.00 B:23.59 /0.00 @:0ndstop:0 0 0 0 0 0 0
+
+=== @M3003 V0*A160 ===
+    invalid
+    pin name is invalid
+    pin name is invalid
+    Settings Stored (836 bytes; crc 60890)
+    Settings saved successfully
+    echo:M3003 V0
+    
+
+=== @M3004*31C0 ===
+    .0.3
+    
+
+=== @M3005*21E1 ===
+    
+    
+
+=== @M3006*1182 ===
+    and: "M3006"
+     B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 e
+
+=== @M3007*01A3 ===
+    ok
+    
+    +ringbuf:1,328,0
+    Unknown command: "M3007"
+
+=== @M3008*F04C ===
+    ok
+    
+    +ringbuf:1,328,0
+    Unknown command: "M3008"
+
+=== @M3010*4275 ===
+    ok
+    
+    +ringbuf:1,328,0
+    Unknown command: "M3010"
+
+=== @M3011*5254 ===
+    ok
+    
+    +ringbuf:1,328,0
+     T:22.20 /0.00 B:23.59 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+
+=== @M3011 S1*098D ===
+    ok
+    
+    +ringbuf:1,328,0
+    ANKER_V8111_HW_V0.0.0_SW_V0.0.0
+
+=== @M3020*1726 ===
+    ok
+    
+    +ringbuf:1,328,0
+
+=== @M3020 V0*7E3F ===
+    ok
+    
+    +ringbuf:1,328,0
+
+=== @M3032*0455 ===
+    ok
+    
+    +ringbuf:1,328,0
+     T:22.21 /0.00 B:23.65 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+
+=== @M3033*1474 ===
+    ok
+    
+    +ringbuf:1,328,0
+
+=== @M3034*6493 ===
+    ok
+    
+    +ringbuf:0,328,1
+
+=== @M3035*74B2 ===
+    ok
+    
+    +ringbuf:1,328,0
+    echo: M3035 [H<hotend type>] = 0, hotend[260, 22.89, 1.85, 70.73]
+
+=== @M2021*71B3 ===
+    ok
+    
+    +ringbuf:0,328,1
+     T:22.16 /0.00 B:23.67 /0.00 @:0 B@:0
+    echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+
+=== @M2022*41D0 ===
+    ok
+    
+    +ringbuf:0,328,1
+    echo:Home XY First
+    
+
+=== @M2023*51F1 ===
+    ok
+    
+    +ringbuf:0,328,1
+    echo:Home XY First
+    
+
+=== @M2024*2116 ===
+    ok
+    
+
+=== @M2025*3137 ===
+     T:22.25 /0.00 B:23.63 /0.00 @:0 echo: DEBUG:23 0 0 0 1999 1984 endstop:0 0 0 0 0 0 0
+    
+
+=== @M2030*52A3 ===
+    (no response within window)
+
+=== @M2031*4282 ===
+    ok
+    
+    +ringbuf:1,328,0
+
+=== @M5001*46FC ===
+    B@:0
+    echo: DEBUG:23 0 0 0 1999 1963 e
+
+=== @M5130*34BE ===
+    ok
+    
+    +ringbuf:1,328,0
+    Unknown comm
+[*] SIGCONT maker_app_sample + maker_app_daemon.sh

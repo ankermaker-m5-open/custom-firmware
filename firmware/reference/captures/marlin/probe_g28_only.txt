@@ -1,0 +1,51 @@
+[*] sending 3 commands, window=150.0s each
+[*] SIGSTOP maker_app_daemon.sh + maker_app_sample
+[*] stty -F /dev/ttyS5 1000000 raw -echo cs8 -parenb -ixon -ixoff
+
+=== @M155 S0*09A6 ===
+    ok
+    
+    +ringbuf:0,328,1
+
+=== @G28*4C91 ===
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: save_hominng_current=673 887 795 795
+    pin name is invalid
+    pin name is invalid
+    =====stepperX.stored.stealthChop_enabled set success=====
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    =====stepperY.stored.stealthChop_enabled set success=====
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: set_stepping_mode=1 1 1 1
+    echo:current bed leveling state: enabled-1, valid-1, new state-0
+    
+     T:22.07 /0.00 B:23.83 /0.00 @:0 B@:0
+    echo: DEBUG:4 5 4 0 40 30 endstop:5 0 0 8747 16612 0 0
+
+=== @M114*E5FC ===
+    X:117.00 Y:117.00 Z:10.00 E:0.00 Count X:14976 Y:14976 Z:4000
+    ok
+    
+    +ringbuf:1,200,0
+    X:117.00 Y:117.00 Z:10.00 E:0.00 Count X:14976 Y:14976 Z:3959
+    pin name is invalid
+    echo: start-sensorless=500 0 0 0
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    pin name is invalid
+    echo: homing_threshold=80 80 105 105 1 1 1 1
+[*] SIGCONT maker_app_sample + maker_app_daemon.sh

@@ -1,0 +1,38 @@
+# Run with: docker compose up -d   (or: podman compose up -d)
+#
+# Expects ./mosquitto/certs/ to hold three files on the production host:
+#   - ca.crt      : the ISSUING CA (what signed server.crt). This is what
+#                   gets copied to the printer as /usr/data/override/make-us.crt.
+#                   For Let's Encrypt, this is ISRG Root X1.
+#   - server.crt  : the real server certificate for THIS broker's hostname.
+#                   Printer must be able to resolve that name (or use IP
+#                   with an IP SAN in the cert).
+#   - server.key  : private key matching server.crt. chmod 600.
+#
+# If you don't have a real cert yet, run scripts/gen-self-signed.sh to
+# populate certs/ with a dev CA + server cert, then follow the same
+# push-to-printer procedure.
+
+services:
+  mosquitto:
+    build: .
+    container_name: m5-mqtt
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:1883:1883"   # local tools only; not exposed externally
+      - "8789:8789"              # printer TLS port (match Anker's port)
+    volumes:
+      - ./mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./mosquitto/certs:/mosquitto/certs:ro
+      - mosquitto-data:/mosquitto/data
+      - mosquitto-log:/mosquitto/log
+    healthcheck:
+      test: ["CMD", "mosquitto_sub", "-h", "127.0.0.1", "-p", "1883",
+             "-t", "$$SYS/broker/version", "-C", "1", "-W", "3"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  mosquitto-data:
+  mosquitto-log:

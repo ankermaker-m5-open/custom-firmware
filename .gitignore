@@ -1,0 +1,4 @@
+# Python bytecode and local environment files anywhere in the tree
+__pycache__/
+*.pyc
+.env

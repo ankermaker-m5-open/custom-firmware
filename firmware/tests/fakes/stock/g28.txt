@@ -1,0 +1,146 @@
+# Anker G28 transcript, V3.1.25, from reference/captures/marlin/motion_check_2026-12-11.txt.
+# Extracted by script, not typed; times are seconds after G28 was sent. Every
+# captured G28 has these lines in this order; measured values (axis positions,
+# probe Z) differ slightly between runs. {start} is the position report after
+# Z is raised to 10: it carries the X/Y homing started from. The final
+# position, "+ringbuf" and "ok" follow the last line.
+0.12	pin name is invalid
+0.13	pin name is invalid
+0.14	pin name is invalid
+0.15	pin name is invalid
+0.15	echo: save_hominng_current=673 887 795 795
+0.15	pin name is invalid
+0.17	pin name is invalid
+0.18	=====stepperX.stored.stealthChop_enabled set success=====
+0.18	pin name is invalid
+0.19	pin name is invalid
+0.20	pin name is invalid
+0.22	pin name is invalid
+0.23	=====stepperY.stored.stealthChop_enabled set success=====
+0.23	pin name is invalid
+0.24	pin name is invalid
+0.25	pin name is invalid
+0.26	pin name is invalid
+0.27	pin name is invalid
+0.28	pin name is invalid
+0.28	pin name is invalid
+0.29	pin name is invalid
+0.30	echo: set_stepping_mode=1 1 1 1
+0.30	echo:current bed leveling state: enabled-1, valid-1, new state-0
+1.49	{start}
+1.49	pin name is invalid
+1.51	echo: start-sensorless=500 0 0 0
+1.51	pin name is invalid
+1.52	pin name is invalid
+1.53	pin name is invalid
+1.54	pin name is invalid
+1.54	echo: homing_threshold=80 80 105 105 1 1 1 1
+5.22	X-STOPDDD!
+5.23	echo: end-sensorless=0 0 0 0
+5.23	echo: homing_threshold=80 80 105 105
+5.96	pin name is invalid
+5.98	echo: start-sensorless=500 0 0 0
+5.98	pin name is invalid
+5.99	pin name is invalid
+5.99	pin name is invalid
+6.00	pin name is invalid
+6.01	echo: homing_threshold=80 80 105 105 1 1 1 1
+6.61	X-STOPDDD!
+6.63	echo: end-sensorless=0 0 0 0
+6.63	echo: homing_threshold=80 80 105 105
+6.63	======axis: 0======pos: -10.000000, threshold: -15.000000=======
+7.22	pin name is invalid
+7.24	pin name is invalid
+7.25	pin name is invalid
+7.25	pin name is invalid
+7.26	pin name is invalid
+7.27	echo: restore_stepping_mode=0 1 1 1
+7.29	pin name is invalid
+7.30	pin name is invalid
+7.30	pin name is invalid
+7.31	pin name is invalid
+7.32	echo: restore_hominng_current=795 887 795 795
+7.32	pin name is invalid
+7.34	echo: start-sensorless=0 520 0 0
+7.34	pin name is invalid
+7.35	pin name is invalid
+7.36	pin name is invalid
+7.36	pin name is invalid
+7.37	echo: homing_threshold=80 80 105 105 0 1 1 1
+11.42	Y-STOPDDD!
+11.43	echo: end-sensorless=0 0 0 0
+11.43	echo: homing_threshold=80 80 105 105
+12.16	pin name is invalid
+12.18	echo: start-sensorless=0 520 0 0
+12.18	pin name is invalid
+12.19	pin name is invalid
+12.20	pin name is invalid
+12.21	pin name is invalid
+12.22	echo: homing_threshold=80 80 105 105 0 1 1 1
+12.82	Y-STOPDDD!
+12.83	echo: end-sensorless=0 0 0 0
+12.83	echo: homing_threshold=80 80 105 105
+12.83	======axis: 1======pos: 10.007812, threshold: 15.000000=======
+13.43	pin name is invalid
+13.44	pin name is invalid
+13.45	pin name is invalid
+13.46	pin name is invalid
+13.47	pin name is invalid
+13.47	echo: restore_stepping_mode=0 0 1 1
+13.49	pin name is invalid
+13.50	pin name is invalid
+13.51	pin name is invalid
+13.52	pin name is invalid
+13.52	echo: restore_hominng_current=795 1546 795 795
+13.73	pin name is invalid
+13.75	pin name is invalid
+13.77	echo: start-sensorless=0 0 2000 2000
+13.77	pin name is invalid
+13.78	pin name is invalid
+13.79	pin name is invalid
+13.80	pin name is invalid
+13.80	echo: homing_threshold=80 80 105 105 0 0 1 1
+15.41	echo: endstop-hitZ2=8 2
+15.43	Z-STOPDDD!
+15.43	 trigger!!
+15.43	echo: endstop-hitZ1=12 0
+15.45	echo: end-sensorless=0 0 0 0
+15.45	echo: homing_threshold=80 80 105 105
+16.25	pin name is invalid
+16.27	pin name is invalid
+16.29	echo: start-sensorless=0 0 2000 2000
+16.29	pin name is invalid
+16.29	pin name is invalid
+16.30	pin name is invalid
+16.31	pin name is invalid
+16.32	echo: homing_threshold=80 80 105 105 0 0 1 1
+17.11	echo: endstop-hitZ1=4 1
+17.11	Z-STOPDDD!
+17.11	 trigger!!
+17.11	echo: endstop-hitZ2=12 0
+17.13	echo: end-sensorless=0 0 0 0
+17.13	echo: homing_threshold=80 80 105 105
+17.13	echo: at_home= -6.0025 -0.1600 0.1600 0.0000
+17.93	echo: z1_align=0.17 0.17
+18.11	echo: z2_align=0.00 0.00
+18.11	pin name is invalid
+18.12	pin name is invalid
+18.13	pin name is invalid
+18.14	pin name is invalid
+18.15	echo: restore_stepping_mode=0 0 1 1
+18.15	pin name is invalid
+18.16	pin name is invalid
+18.16	pin name is invalid
+18.17	pin name is invalid
+18.18	echo: restore_hominng_current=795 1546 795 795
+18.18	X:1.00 Y:248.00 Z:6.01 E:0.00 Count X:128 Y:31744 Z:2405
+19.67	probe_start
+23.67	Z-STOPDDD!
+23.67	 probe trigger!!
+23.67	echo: Z homing first=-3.85
+24.68	probe_start
+26.84	Z-STOPDDD!
+26.84	 probe trigger!!
+26.84	echo_<2-0> = Z homing try:0 Probe Z at:-3.86 diff:0.01 -3.86 2157
+26.84	echo: at_home= -3.8600 -0.1600 0.1600 0.0000
+27.26	echo:current bed leveling state: enabled-0, valid-1, new state-1

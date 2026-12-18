@@ -1,0 +1,64 @@
+# Overlay for the host build used by the conformance tests. Applied after
+# m5-settings.txt. It keeps every setting that shapes what the board prints
+# (queue sizes, the Anker link, pause/stop, reports) and swaps the M5's
+# hardware for Marlin's simulated board, which has no TMC drivers, nozzle
+# board, StallGuard or power switches. Never flashed to anything.
+
+base MOTHERBOARD = BOARD_SIMULATED                           # LINUX HAL, serial on stdin/stdout
+base SERIAL_PORT = 0
+base SERIAL_PORT_2 off
+base BAUDRATE_2 off
+base SERIAL_PORT_3 off
+base BAUDRATE_3 off
+
+# Plain step/dir drivers: the simulated board has no TMC UART
+base X_DRIVER_TYPE = A4988
+base Y_DRIVER_TYPE = A4988
+base Z_DRIVER_TYPE = A4988
+base Z2_DRIVER_TYPE off
+base E0_DRIVER_TYPE = A4988
+adv  SENSORLESS_HOMING off
+adv  HYBRID_THRESHOLD off
+adv  TMC_DEBUG off
+adv  Z_MULTI_ENDSTOPS off
+
+# Endstops instead of the nozzle probe
+base NOZZLE_AS_PROBE off
+base USE_PROBE_FOR_Z_HOMING off
+base Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN on
+base Z_SAFE_HOMING off
+base AUTO_BED_LEVELING_BILINEAR off
+base RESTORE_LEVELING_AFTER_G28 off
+base PREHEAT_BEFORE_LEVELING off
+base Z_MIN_PROBE_REPEATABILITY_TEST off
+base ENDSTOPPULLUPS on
+base ENDSTOPPULLDOWN_XMIN off
+base ENDSTOPPULLDOWN_YMAX off
+base ENDSTOPPULLUP_ZMIN_PROBE off
+base ENDSTOP_INTERRUPTS_FEATURE off
+adv  BABYSTEP_ZPROBE_OFFSET off
+adv  USE_CONTROLLER_FAN off
+adv  E0_AUTO_FAN_PIN = -1
+
+# M5 hardware the simulated board does not have
+adv  BOARD_CONFIGURE = 0
+adv  MOTOR_EN_CONTROL = 0
+adv  HEATER_EN_CONTROL = 0
+adv  PROVE_CONTROL = 0
+adv  COMPATIBLE_0_2AND_0_3 = 0
+adv  ANKER_NOZZLE_BOARD = 0
+adv  USE_Z_SENSORLESS = 0
+adv  ANKER_ANLIGN = 0
+adv  ANKER_TMC_SET = 0
+adv  ANKER_PROBE_SET = 0
+adv  ANKER_PROBE_DETECT_TIMES = 0
+adv  ANKER_PROBE_CONFIRM_RETRY = 0
+adv  ANKER_NOZZLE_PROBE_OFFSET = 0
+adv  ANKER_LEVEING = 0
+adv  ANKER_LEVEING_FADE = 0
+adv  WS1_HOMING_5X = 0
+adv  EVT_HOMING_5X = 0
+adv  ANKER_VALIDATE_HOMING_ENDSTOPS = 0
+adv  ANKER_FIX_ENDSTOPR = 0
+adv  ADAPT_DETACHED_NOZZLE = 0
+adv  ANKER_LINK_SERIAL_INDEX = 0                         # the only serial port of the simulated board

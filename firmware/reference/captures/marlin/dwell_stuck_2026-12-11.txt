@@ -1,0 +1,46 @@
+# 2026-12-11 G4 S8 dwell then N x M105, then M2024/M2025. Board stopped answering commands after this (heartbeat continued).
+[*] SIGSTOP maker_app_daemon.sh + maker_app_sample
+[*] stty -F /dev/ttyS5 1000000 raw -echo cs8 -parenb -ixon -ixoff
+=== G4 S8 then ===
+=== 1 x M105 during dwell ===
+    ok
+    +ringbuf:1,328,0
+=== M2021 during dwell (1) ===
+    ok
+    +ringbuf:1,328,0
+     T:21.70 /0.00 B:22.87 /0.00 @:0 B@:0
+    echo: DEBUG:2 2 1 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+=== G4 S8 then ===
+=== 20 x M105 during dwell ===
+    ok
+    +ringbuf:22,328,0
+=== M2021 during dwell (20) ===
+    ok
+    +ringbuf:22,328,0
+     T:21.67 /0.00 B:22.91 /0.00 @:0 B@:0
+    echo: DEBUG:2 2 1 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+=== G4 S8 then ===
+=== 100 x M105 during dwell ===
+    ok
+    +ringbuf:123,328,0
+=== M2021 during dwell (100) ===
+    ok
+    +ringbuf:123,328,0
+    +ringbuf:123,328,0
+    ok
+    ok T:21.99 /0.00 B:23.09 /0.00 @:0 B@:0
+     T:22.09 /0.00 B:23.32 /0.00 @:0 B@:0
+    echo: DEBUG:2 2 1 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+=== M2024 idle ===
+    ok
+    +ringbuf:121,328,0
+=== 100 x M105 after stop ===
+     T:21.82 /0.00 B:23.26 /0.00 @:0 B@:0
+    echo: DEBUG:2 2 1 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+=== M2025 ===
+=== 100 x M105 after clear ===
+     T:21.91 /0.00 B:23.01 /0.00 @:0 B@:0
+    echo: DEBUG:2 2 1 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+[*] SIGCONT maker_app_sample + maker_app_daemon.sh
+
+# Follow-up M112: ok, ringbuf:1, 'echo:M112 Shutdown', 'Error:Printer halted. kill() called!', then total silence (no reboot after 60 s).

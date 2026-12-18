@@ -1,0 +1,26 @@
+# SHA256 checksums for your pristine captures.
+#
+# `revert_to_factory.sh` and sanity checks consume this file. The
+# sha256s depend on your own printer's content — generate them after
+# running the capture procedure in `building-your-own-backup.md`:
+#
+#     cd my-m5-backup/
+#     sha256sum pristine_ota_pointer.bin pristine_kernel.img \
+#               pristine_rootfs.img pre_gpt.bin \
+#               > SHA256SUMS
+#
+# Then verify any time with:
+#
+#     sha256sum -c SHA256SUMS
+#
+# Below is the format each line should take (one line per captured
+# blob):
+#
+# <64-hex-chars>  pristine_ota_pointer.bin
+# <64-hex-chars>  pristine_kernel.img
+# <64-hex-chars>  pristine_rootfs.img
+# <64-hex-chars>  pre_gpt.bin
+#
+# No specific hashes are preserved in this reference tree because they
+# identify a particular printer's build + capture run. Yours will
+# differ; that's expected and correct.

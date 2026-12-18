@@ -1,0 +1,403 @@
+# 2026-12-11 marlin_motion_check.py, unheated. Raw, timestamps in s.
+[*] SIGSTOP maker_app_daemon.sh + maker_app_sample
+[*] stty -F /dev/ttyS5 1000000 raw -echo cs8 -parenb -ixon -ixoff
+   0.89    T:21.67 /0.00 B:22.85 /0.00 @:0 B@:0
+   0.89   echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+   1.79 >>> baseline: M114
+   1.87   X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+   1.87   ok
+   1.87   +ringbuf:1,328,0
+   1.87   X:-1.00 Y:248.00 Z:-0.40 E:0.00 Count X:-128 Y:31744 Z:0
+   3.56    T:21.78 /0.00 B:23.05 /0.00 @:0 B@:0
+   3.56   echo: DEBUG:23 0 0 0 1999 1749 endstop:0 0 0 0 0 0 0
+   3.96 >>> home: G28
+   4.08   pin name is invalid
+   4.09   pin name is invalid
+   4.10   pin name is invalid
+   4.11   pin name is invalid
+   4.11   echo: save_hominng_current=673 887 795 795
+   4.11   pin name is invalid
+   4.13   pin name is invalid
+   4.14   =====stepperX.stored.stealthChop_enabled set success=====
+   4.14   pin name is invalid
+   4.15   pin name is invalid
+   4.16   pin name is invalid
+   4.18   pin name is invalid
+   4.19   =====stepperY.stored.stealthChop_enabled set success=====
+   4.19   pin name is invalid
+   4.20   pin name is invalid
+   4.21   pin name is invalid
+   4.22   pin name is invalid
+   4.23   pin name is invalid
+   4.24   pin name is invalid
+   4.24   pin name is invalid
+   4.25   pin name is invalid
+   4.26   echo: set_stepping_mode=1 1 1 1
+   4.26   echo:current bed leveling state: enabled-1, valid-1, new state-0
+   5.45   X:-1.00 Y:248.00 Z:10.00 E:0.00 Count X:-128 Y:31744 Z:3958
+   5.45   pin name is invalid
+   5.47   echo: start-sensorless=500 0 0 0
+   5.47   pin name is invalid
+   5.48   pin name is invalid
+   5.49   pin name is invalid
+   5.50   pin name is invalid
+   5.50   echo: homing_threshold=80 80 105 105 1 1 1 1
+   6.56    T:21.64 /0.00 B:23.03 /0.00 @:0 B@:0
+   6.56   echo: DEBUG:4 7 6 0 61 25 endstop:5 0 0 23038 22440 0 0
+   9.18   X-STOPDDD!
+   9.19   echo: end-sensorless=0 0 0 0
+   9.19   echo: homing_threshold=80 80 105 105
+   9.56    T:21.74 /0.00 B:22.95 /0.00 @:0 B@:0
+   9.56   echo: DEBUG:4 7 6 0 40 14 endstop:5 0 0 53038 52440 0 0
+   9.92   pin name is invalid
+   9.94   echo: start-sensorless=500 0 0 0
+   9.94   pin name is invalid
+   9.95   pin name is invalid
+   9.95   pin name is invalid
+   9.96   pin name is invalid
+   9.97   echo: homing_threshold=80 80 105 105 1 1 1 1
+  10.57   X-STOPDDD!
+  10.59   echo: end-sensorless=0 0 0 0
+  10.59   echo: homing_threshold=80 80 105 105
+  10.59   ======axis: 0======pos: -10.000000, threshold: -15.000000=======
+  11.18   pin name is invalid
+  11.20   pin name is invalid
+  11.21   pin name is invalid
+  11.21   pin name is invalid
+  11.22   pin name is invalid
+  11.23   echo: restore_stepping_mode=0 1 1 1
+  11.25   pin name is invalid
+  11.26   pin name is invalid
+  11.26   pin name is invalid
+  11.27   pin name is invalid
+  11.28   echo: restore_hominng_current=795 887 795 795
+  11.28   pin name is invalid
+  11.30   echo: start-sensorless=0 520 0 0
+  11.30   pin name is invalid
+  11.31   pin name is invalid
+  11.32   pin name is invalid
+  11.32   pin name is invalid
+  11.33   echo: homing_threshold=80 80 105 105 0 1 1 1
+  12.56    T:21.79 /0.00 B:22.97 /0.00 @:0 B@:0
+  12.56   echo: DEBUG:4 8 6 0 49 9 endstop:5 0 0 17502 15904 0 0
+  15.38   Y-STOPDDD!
+  15.39   echo: end-sensorless=0 0 0 0
+  15.39   echo: homing_threshold=80 80 105 105
+  15.56    T:22.01 /0.00 B:22.93 /0.00 @:0 B@:0
+  15.56   echo: DEBUG:4 8 6 0 1999 1965 endstop:5 0 0 47502 45904 0 0
+  16.12   pin name is invalid
+  16.14   echo: start-sensorless=0 520 0 0
+  16.14   pin name is invalid
+  16.15   pin name is invalid
+  16.16   pin name is invalid
+  16.17   pin name is invalid
+  16.18   echo: homing_threshold=80 80 105 105 0 1 1 1
+  16.78   Y-STOPDDD!
+  16.79   echo: end-sensorless=0 0 0 0
+  16.79   echo: homing_threshold=80 80 105 105
+  16.79   ======axis: 1======pos: 10.007812, threshold: 15.000000=======
+  17.39   pin name is invalid
+  17.40   pin name is invalid
+  17.41   pin name is invalid
+  17.42   pin name is invalid
+  17.43   pin name is invalid
+  17.43   echo: restore_stepping_mode=0 0 1 1
+  17.45   pin name is invalid
+  17.46   pin name is invalid
+  17.47   pin name is invalid
+  17.48   pin name is invalid
+  17.48   echo: restore_hominng_current=795 1546 795 795
+  17.69   pin name is invalid
+  17.71   pin name is invalid
+  17.73   echo: start-sensorless=0 0 2000 2000
+  17.73   pin name is invalid
+  17.74   pin name is invalid
+  17.75   pin name is invalid
+  17.76   pin name is invalid
+  17.76   echo: homing_threshold=80 80 105 105 0 0 1 1
+  18.56    T:21.79 /0.00 B:23.12 /0.00 @:0 B@:0
+  18.56   echo: DEBUG:4 9 6 0 61 52 endstop:5 0 0 11966 5068 0 0
+  19.06 >>> ringbuf during homing: M2021
+  19.18   ok
+  19.18   +ringbuf:0,200,1
+  19.37   echo: endstop-hitZ2=8 2
+  19.39   Z-STOPDDD!
+  19.39    trigger!!
+  19.39   echo: endstop-hitZ1=12 0
+  19.41   echo: end-sensorless=0 0 0 0
+  19.41   echo: homing_threshold=80 80 105 105
+  20.21   pin name is invalid
+  20.23   pin name is invalid
+  20.25   echo: start-sensorless=0 0 2000 2000
+  20.25   pin name is invalid
+  20.25   pin name is invalid
+  20.26   pin name is invalid
+  20.27   pin name is invalid
+  20.28   echo: homing_threshold=80 80 105 105 0 0 1 1
+  21.07   echo: endstop-hitZ1=4 1
+  21.07   Z-STOPDDD!
+  21.07    trigger!!
+  21.07   echo: endstop-hitZ2=12 0
+  21.09   echo: end-sensorless=0 0 0 0
+  21.09   echo: homing_threshold=80 80 105 105
+  21.09   echo: at_home= -6.0025 -0.1600 0.1600 0.0000
+  21.56    T:21.46 /0.00 B:22.93 /0.00 @:0 B@:0
+  21.56   echo: DEBUG:4 9 6 0 61 34 endstop:1 0 0 41966 19218 0 0
+  21.89   echo: z1_align=0.17 0.17
+  22.07   echo: z2_align=0.00 0.00
+  22.07   pin name is invalid
+  22.08   pin name is invalid
+  22.09   pin name is invalid
+  22.10   pin name is invalid
+  22.11   echo: restore_stepping_mode=0 0 1 1
+  22.11   pin name is invalid
+  22.12   pin name is invalid
+  22.12   pin name is invalid
+  22.13   pin name is invalid
+  22.14   echo: restore_hominng_current=795 1546 795 795
+  22.14   X:1.00 Y:248.00 Z:6.01 E:0.00 Count X:128 Y:31744 Z:2405
+  23.63   probe_start
+  24.56    T:21.78 /0.00 B:23.24 /0.00 @:0 B@:0
+  24.56   echo: DEBUG:4 13 9 0 1999 526 endstop:7 0 0 6430 28478 0 0
+  27.56    T:21.84 /0.00 B:23.14 /0.00 @:0 B@:0
+  27.56   echo: DEBUG:4 13 9 0 61 38 endstop:7 0 0 36430 58478 0 0
+  27.63   Z-STOPDDD!
+  27.63    probe trigger!!
+  27.63   echo: Z homing first=-3.85
+  28.64   probe_start
+  30.56    T:21.98 /0.00 B:22.81 /0.00 @:0 B@:0
+  30.56   echo: DEBUG:4 13 9 0 61 16 endstop:7 0 0 894 12872 0 0
+  30.80   Z-STOPDDD!
+  30.80    probe trigger!!
+  30.80   echo_<2-0> = Z homing try:0 Probe Z at:-3.86 diff:0.01 -3.86 2157
+  30.80   echo: at_home= -3.8600 -0.1600 0.1600 0.0000
+  31.22   echo:current bed leveling state: enabled-0, valid-1, new state-1
+  31.22   X:117.00 Y:117.00 Z:2.00 E:0.00 Count X:14976 Y:14976 Z:760
+  31.22   +ringbuf:2,328,1
+  31.22   ok
+  33.56    T:21.91 /0.00 B:23.12 /0.00 @:0 B@:0
+  33.56   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  36.56    T:21.93 /0.00 B:23.03 /0.00 @:0 B@:0
+  36.56   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  39.56    T:21.44 /0.00 B:23.03 /0.00 @:0 B@:0
+  39.56   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  42.56    T:21.91 /0.00 B:22.93 /0.00 @:0 B@:0
+  42.56   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  45.56    T:21.60 /0.00 B:22.66 /0.00 @:0 B@:0
+  45.56   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  48.56    T:22.09 /0.00 B:22.97 /0.00 @:0 B@:0
+  48.56   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  51.56    T:21.90 /0.00 B:23.05 /0.00 @:0 B@:0
+  51.56   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  54.56    T:21.85 /0.00 B:22.97 /0.00 @:0 B@:0
+  54.56   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  57.56    T:21.88 /0.00 B:22.91 /0.00 @:0 B@:0
+  57.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  60.56    T:21.75 /0.00 B:22.81 /0.00 @:0 B@:0
+  60.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  63.56    T:21.67 /0.00 B:22.83 /0.00 @:0 B@:0
+  63.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  66.56    T:21.75 /0.00 B:22.85 /0.00 @:0 B@:0
+  66.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  69.56    T:21.50 /0.00 B:22.91 /0.00 @:0 B@:0
+  69.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  72.56    T:21.84 /0.00 B:22.89 /0.00 @:0 B@:0
+  72.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  75.56    T:21.42 /0.00 B:23.11 /0.00 @:0 B@:0
+  75.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  78.56    T:22.00 /0.00 B:23.05 /0.00 @:0 B@:0
+  78.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  81.56    T:21.94 /0.00 B:22.89 /0.00 @:0 B@:0
+  81.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  84.56    T:21.70 /0.00 B:22.89 /0.00 @:0 B@:0
+  84.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  87.56    T:21.97 /0.00 B:23.05 /0.00 @:0 B@:0
+  87.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  90.56    T:21.91 /0.00 B:23.28 /0.00 @:0 B@:0
+  90.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  93.56    T:21.67 /0.00 B:22.89 /0.00 @:0 B@:0
+  93.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  94.27 >>> position after homing: M114
+  94.36   X:117.00 Y:117.00 Z:2.00 E:0.00 Count X:14976 Y:14976 Z:800
+  94.36   ok
+  94.36   +ringbuf:1,328,0
+  94.36   X:117.00 Y:117.00 Z:2.00 E:0.00 Count X:14976 Y:14976 Z:800
+  96.36 >>> relative mode: G91
+  96.48   ok
+  96.48   +ringbuf:1,328,0
+  96.56    T:21.89 /0.00 B:22.97 /0.00 @:0 B@:0
+  96.57   echo: DEBUG:23 0 0 0 1999 1793 endstop:0 0 0 7468 15402 0 0
+  97.57 >>> move +10 X: G1 X10.000 Y0.000 F1200
+  97.65   ok
+  97.65   +ringbuf:1,328,0
+  99.56    T:21.53 /0.00 B:23.01 /0.00 @:0 B@:0
+  99.57   echo: DEBUG:23 0 0 0 1999 337 endstop:0 0 0 7468 15402 0 0
+ 100.67 >>> same move again: G1 X10.000 Y0.000 F1200
+ 100.75   ok
+ 100.75   crc collision...
+ 100.75   Repeat packet
+ 102.56    T:21.83 /0.00 B:22.89 /0.00 @:0 B@:0
+ 102.57   echo: DEBUG:23 0 0 0 1999 337 endstop:0 0 0 7468 15402 0 0
+ 103.77 >>> wait: M400
+ 103.88   +ringbuf:0,328,1
+ 103.88   ok
+ 105.56    T:21.98 /0.00 B:22.77 /0.00 @:0 B@:0
+ 105.57   echo: DEBUG:23 0 0 0 1999 337 endstop:0 0 0 7468 15402 0 0
+ 108.56    T:22.03 /0.00 B:23.03 /0.00 @:0 B@:0
+ 108.57   echo: DEBUG:23 0 0 0 1999 337 endstop:0 0 0 7468 15402 0 0
+ 108.97 >>> position: +10 or +20?: M114
+ 109.08   X:127.00 Y:117.00 Z:2.00 E:0.00 Count X:16256 Y:14976 Z:800
+ 109.08   ok
+ 109.08   +ringbuf:1,328,0
+ 109.08   X:127.00 Y:117.00 Z:2.00 E:0.00 Count X:16256 Y:14976 Z:800
+ 111.08 >>> absolute mode: G90
+ 111.17   ok
+ 111.17   +ringbuf:1,328,0
+ 111.56    T:21.99 /0.00 B:22.91 /0.00 @:0 B@:0
+ 111.57   echo: DEBUG:23 0 0 0 1999 337 endstop:0 0 0 7468 15402 0 0
+ 112.27 >>> two slow moves: G1 X60 Y60 F600,G1 X170 Y170 F600
+ 112.35   ok
+ 112.35   +ringbuf:2,328,0
+ 114.35 >>> pause: M2022
+ 114.49   ok
+ 114.49   +ringbuf:2,328,1
+ 114.56    T:22.06 /0.00 B:22.99 /0.00 @:0 B@:0
+ 114.57   echo: DEBUG:23 0 0 0 61 55 endstop:0 0 0 7468 15402 0 0
+ 117.56    T:21.55 /0.00 B:22.97 /0.00 @:0 B@:0
+ 117.57   echo: DEBUG:23 0 0 0 61 45 endstop:0 0 0 7468 15402 0 0
+ 120.56    T:22.04 /0.00 B:22.97 /0.00 @:0 B@:0
+ 120.57   echo: DEBUG:23 0 0 0 61 6 endstop:0 0 0 7468 15402 0 0
+ 123.56    T:21.72 /0.00 B:22.50 /0.00 @:0 B@:0
+ 123.57   echo: DEBUG:23 0 0 0 61 37 endstop:0 0 0 7468 15402 0 0
+ 126.56    T:21.81 /0.00 B:23.18 /0.00 @:0 B@:0
+ 126.57   echo: DEBUG:23 0 0 0 61 45 endstop:0 0 0 7468 15402 0 0
+ 129.56 >>> position while paused: M114
+ 129.68    T:21.66 /0.00 B:22.97 /0.00 @:0 B@:0
+ 129.68   echo: DEBUG:23 0 0 0 61 53 endstop:0 0 0 7468 15402 0 0
+ 131.68 >>> queue while paused: M2021
+ 132.56    T:21.92 /0.00 B:23.03 /0.00 @:0 B@:0
+ 132.57   echo: DEBUG:23 0 0 0 61 15 endstop:0 0 0 7468 15402 0 0
+ 133.87 >>> resume: M2023
+ 135.56    T:21.90 /0.00 B:23.12 /0.00 @:0 B@:0
+ 135.57   echo: DEBUG:23 0 0 0 61 23 endstop:0 0 0 7468 15402 0 0
+ 136.62   X:170.00 Y:170.00 Z:2.00 E:0.00 Count X:21760 Y:21760 Z:800
+ 136.62   ok
+ 136.62   +ringbuf:5,328,0
+ 136.62   ok
+ 136.62   +ringbuf:5,328,0
+ 136.62   ok
+ 136.62   +ringbuf:5,328,0
+ 136.62   X:10.00 Y:0.00 Z:2.00 E:0.00 Count X:1280 Y:0 Z:800
+ 138.56    T:21.96 /0.00 B:22.91 /0.00 @:0 B@:0
+ 138.57   echo: DEBUG:23 0 0 0 49 23 endstop:0 0 0 7468 15402 0 0
+ 141.56    T:21.88 /0.00 B:23.09 /0.00 @:0 B@:0
+ 141.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 144.56    T:21.82 /0.00 B:22.64 /0.00 @:0 B@:0
+ 144.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 147.56    T:21.67 /0.00 B:22.89 /0.00 @:0 B@:0
+ 147.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 150.56    T:21.68 /0.00 B:22.97 /0.00 @:0 B@:0
+ 150.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 153.56    T:21.78 /0.00 B:23.05 /0.00 @:0 B@:0
+ 153.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 153.97 >>> wait after resume: M400
+ 154.07   +ringbuf:0,328,1
+ 154.07   ok
+ 156.56    T:22.13 /0.00 B:23.18 /0.00 @:0 B@:0
+ 156.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 159.56    T:21.63 /0.00 B:23.05 /0.00 @:0 B@:0
+ 159.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 162.56    T:21.75 /0.00 B:22.68 /0.00 @:0 B@:0
+ 162.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 165.56    T:21.77 /0.00 B:22.93 /0.00 @:0 B@:0
+ 165.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 168.56    T:21.96 /0.00 B:23.07 /0.00 @:0 B@:0
+ 168.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 171.56    T:21.64 /0.00 B:22.95 /0.00 @:0 B@:0
+ 171.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 174.56    T:21.90 /0.00 B:22.83 /0.00 @:0 B@:0
+ 174.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 177.56    T:21.77 /0.00 B:23.01 /0.00 @:0 B@:0
+ 177.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 180.56    T:21.89 /0.00 B:22.91 /0.00 @:0 B@:0
+ 180.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 183.57    T:21.88 /0.00 B:22.97 /0.00 @:0 B@:0
+ 183.57   echo: DEBUG:23 0 0 0 1999 1309 endstop:0 0 0 7468 15402 0 0
+ 184.07 >>> position after resume: M114
+ 184.16   X:170.00 Y:170.00 Z:2.00 E:0.00 Count X:21760 Y:21760 Z:800
+ 184.16   ok
+ 184.16   +ringbuf:1,328,0
+ 184.16   X:170.00 Y:170.00 Z:2.00 E:0.00 Count X:21760 Y:21760 Z:800
+ 186.16 >>> two slow moves again: G1 X60 Y60 F600,G1 X170 Y170 F600
+ 186.25   ok
+ 186.25   +ringbuf:2,328,0
+ 186.57    T:21.74 /0.00 B:23.01 /0.00 @:0 B@:0
+ 186.57   echo: DEBUG:23 0 0 0 61 41 endstop:0 0 0 7468 15402 0 0
+ 188.27 >>> stop: M2024
+ 188.36   ok
+ 188.36   +ringbuf:2,328,1
+ 188.36   a-STOPDDD!
+ 189.57    T:21.67 /0.00 B:23.12 /0.00 @:0 B@:0
+ 189.57   echo: DEBUG:23 0 0 0 1999 1184 endstop:0 0 0 7468 15402 0 0
+ 192.57    T:21.81 /0.00 B:22.81 /0.00 @:0 B@:0
+ 192.57   echo: DEBUG:23 0 0 0 1999 1184 endstop:0 0 0 7468 15402 0 0
+ 195.57    T:22.03 /0.00 B:23.12 /0.00 @:0 B@:0
+ 195.57   echo: DEBUG:23 0 0 0 1999 1184 endstop:0 0 0 7468 15402 0 0
+ 196.37 >>> position after stop: M114
+ 196.51   X:156.02 Y:156.02 Z:2.00 E:0.00 Count X:19970 Y:19970 Z:800
+ 196.51   ok
+ 196.51   +ringbuf:1,328,0
+ 196.51   X:156.02 Y:156.02 Z:2.00 E:0.00 Count X:19970 Y:19970 Z:800
+ 198.51 >>> queue after stop: M2021
+ 198.60    T:21.92 /0.00 B:23.14 /0.00 @:0 B@:0
+ 198.60   echo: DEBUG:23 0 0 0 1999 1184 endstop:0 0 0 7468 15402 0 0
+ 198.60   ok
+ 198.60   +ringbuf:0,328,1
+ 200.60 >>> dwell 15 s: G4 S15
+ 201.57    T:21.66 /0.00 B:22.79 /0.00 @:0 B@:0
+ 201.57   echo: DEBUG:2 2 1 0 1999 1184 endstop:0 0 0 7468 15402 0 0
+ 201.77 >>> queue 200 x M105: M105,M105,M105,M105,M105,M105,M105,M105,... (200 cmds)
+ 201.86   +ringbuf:0,328,1
+ 201.86   waiting
+ 201.86   Insufficient queue space!
+ 202.86 >>> queue 200 more: M105,M105,M105,M105,M105,M105,M105,M105,... (200 cmds)
+ 202.96   +ringbuf:0,328,1
+ 202.96   waiting
+ 202.96   Insufficient queue space!
+ 203.96 >>> queue when full: M2021
+ 204.06   ok
+ 204.06   +ringbuf:0,328,1
+ 204.57    T:21.77 /0.00 B:23.01 /0.00 @:0 B@:0
+ 204.57   echo: DEBUG:2 2 1 0 1999 1184 endstop:0 0 0 7468 15402 0 0
+ 205.07 >>> clear: M2025
+ 205.16   ok
+ 205.16   +ringbuf:0,328,1
+ 205.16   Warning: Current command 2 is being overridden by command 17.
+ 205.16   +ringbuf:0,328,1
+ 205.16   ok
+ 205.16   a-STOPDDD!
+ 207.57    T:21.89 /0.00 B:22.99 /0.00 @:0 B@:0
+ 207.57   echo: DEBUG:23 0 0 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+ 208.17 >>> queue after clear: M2021
+ 208.26   ok
+ 208.26   +ringbuf:0,328,1
+ 210.57    T:21.84 /0.00 B:22.85 /0.00 @:0 B@:0
+ 210.57   echo: DEBUG:23 0 0 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+ 213.57    T:21.84 /0.00 B:22.99 /0.00 @:0 B@:0
+ 213.57   echo: DEBUG:23 0 0 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+ 216.57    T:21.59 /0.00 B:22.99 /0.00 @:0 B@:0
+ 216.57   echo: DEBUG:23 0 0 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+ 219.57    T:21.66 /0.00 B:23.03 /0.00 @:0 B@:0
+ 219.57   echo: DEBUG:23 0 0 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+ 222.57    T:21.86 /0.00 B:23.09 /0.00 @:0 B@:0
+ 222.57   echo: DEBUG:23 0 0 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+ 225.57    T:22.11 /0.00 B:22.97 /0.00 @:0 B@:0
+ 225.57   echo: DEBUG:23 0 0 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+ 228.27 >>> final position: M114
+ 228.40   X:156.02 Y:156.02 Z:2.00 E:0.00 Count X:19970 Y:19970 Z:800
+ 228.40   ok
+ 228.40   +ringbuf:1,328,0
+ 228.40   X:156.02 Y:156.02 Z:2.00 E:0.00 Count X:19970 Y:19970 Z:800
+ 228.57    T:21.67 /0.00 B:22.85 /0.00 @:0 B@:0
+ 228.57   echo: DEBUG:23 0 0 0 1999 1163 endstop:0 0 0 7468 15402 0 0
+[*] SIGCONT maker_app_sample + maker_app_daemon.sh

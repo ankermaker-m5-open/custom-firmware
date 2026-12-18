@@ -1,0 +1,33 @@
+#!/bin/sh
+#
+# S22override_mqtt_cert
+#
+# If /usr/data/override/make-us.crt has been staged by the admin
+# (via ankermake-m5-mqtt/scripts/push-cert-to-printer.sh), bind-mount
+# it over /usr/bin/make-us.crt so the Paho MQTT client picks up our
+# trusted CA instead of Anker's.
+#
+# Idempotent and safe to run at any point after /usr/data is mounted.
+# Runs AFTER S21mount_mmc_ext4, BEFORE S99maker_app_shell.
+
+OVERRIDE=/usr/data/override/make-us.crt
+TARGET=/usr/bin/make-us.crt
+
+case "$1" in
+  start)
+    [ -s "$OVERRIDE" ] || exit 0
+    mount | grep -q " $TARGET " && exit 0
+    mount --bind "$OVERRIDE" "$TARGET"
+    ;;
+  stop)
+    mount | grep -q " $TARGET " && umount "$TARGET"
+    ;;
+  restart|reload)
+    $0 stop
+    $0 start
+    ;;
+  *)
+    echo "usage: $0 {start|stop|restart}" >&2
+    exit 1
+esac
+exit 0
